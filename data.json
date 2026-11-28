@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-28 23:15",
+ "frissitve": "2026-11-29 00:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 91,
-  "N": 40,
+  "tipp": 92,
+  "N": 41,
   "V": 46,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 3.355,
-  "tet_ft": 455000,
-  "profit_ft": 16775,
-  "vissza_ft": 471775
+  "egyseg": 4.615,
+  "tet_ft": 460000,
+  "profit_ft": 23075,
+  "vissza_ft": 483075
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 91,
-   "N": 40,
+   "tipp": 92,
+   "N": 41,
    "V": 46,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 3.355,
-   "tet_ft": 455000,
-   "profit_ft": 16775,
-   "vissza_ft": 471775
+   "egyseg": 4.615,
+   "tet_ft": 460000,
+   "profit_ft": 23075,
+   "vissza_ft": 483075
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-28",
+   "t": "18:30",
+   "m": "Castanet US - Pau",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Castanet US +0,75",
+   "o": 2.26,
+   "r": "N"
+  },
   {
    "d": "2026-11-28",
    "t": "17:00",
