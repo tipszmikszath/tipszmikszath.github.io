@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-29 14:15",
+ "frissitve": "2026-11-29 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 93,
-  "N": 41,
+  "tipp": 94,
+  "N": 42,
   "V": 47,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 3.615,
-  "tet_ft": 465000,
-  "profit_ft": 18075,
-  "vissza_ft": 483075
+  "egyseg": 4.595,
+  "tet_ft": 470000,
+  "profit_ft": 22975,
+  "vissza_ft": 492975
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 93,
-   "N": 41,
+   "tipp": 94,
+   "N": 42,
    "V": 47,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 3.615,
-   "tet_ft": 465000,
-   "profit_ft": 18075,
-   "vissza_ft": 483075
+   "egyseg": 4.595,
+   "tet_ft": 470000,
+   "profit_ft": 22975,
+   "vissza_ft": 492975
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-29",
+   "t": "12:30",
+   "m": "Young Lions - Lion City Sailors",
+   "s": "⚽ Foci",
+   "p": "Gólszám 4,5",
+   "tip": "Kevesebb, mint 4,5",
+   "o": 1.98,
+   "r": "N"
+  },
   {
    "d": "2026-11-29",
    "t": "06:00",
