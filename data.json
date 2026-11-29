@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-29 18:15",
+ "frissitve": "2026-11-29 20:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 94,
-  "N": 42,
+  "tipp": 95,
+  "N": 43,
   "V": 47,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 4.595,
-  "tet_ft": 470000,
-  "profit_ft": 22975,
-  "vissza_ft": 492975
+  "egyseg": 6.135,
+  "tet_ft": 475000,
+  "profit_ft": 30675,
+  "vissza_ft": 505675
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 94,
-   "N": 42,
+   "tipp": 95,
+   "N": 43,
    "V": 47,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 4.595,
-   "tet_ft": 470000,
-   "profit_ft": 22975,
-   "vissza_ft": 492975
+   "egyseg": 6.135,
+   "tet_ft": 475000,
+   "profit_ft": 30675,
+   "vissza_ft": 505675
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-29",
+   "t": "14:00",
+   "m": "Saint-Die Kellermann - Sochaux",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.54,
+   "r": "N"
+  },
   {
    "d": "2026-11-29",
    "t": "12:30",
