@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-29 08:15",
+ "frissitve": "2026-11-29 09:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 92,
+  "tipp": 93,
   "N": 41,
-  "V": 46,
+  "V": 47,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 4.615,
-  "tet_ft": 460000,
-  "profit_ft": 23075,
+  "egyseg": 3.615,
+  "tet_ft": 465000,
+  "profit_ft": 18075,
   "vissza_ft": 483075
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 92,
+   "tipp": 93,
    "N": 41,
-   "V": 46,
+   "V": 47,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 4.615,
-   "tet_ft": 460000,
-   "profit_ft": 23075,
+   "egyseg": 3.615,
+   "tet_ft": 465000,
+   "profit_ft": 18075,
    "vissza_ft": 483075
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-29",
+   "t": "06:00",
+   "m": "Gimpo Citizen - Hwaseong",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Gimpo Citizen",
+   "o": 2.83,
+   "r": "V"
+  },
   {
    "d": "2026-11-28",
    "t": "18:30",
