@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-30 21:15",
+ "frissitve": "2026-11-30 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 96,
-  "N": 44,
+  "tipp": 97,
+  "N": 45,
   "V": 47,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 7.485,
-  "tet_ft": 480000,
-  "profit_ft": 37425,
-  "vissza_ft": 517425
+  "egyseg": 9.175,
+  "tet_ft": 485000,
+  "profit_ft": 45875,
+  "vissza_ft": 530875
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 96,
-   "N": 44,
+   "tipp": 97,
+   "N": 45,
    "V": 47,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 7.485,
-   "tet_ft": 480000,
-   "profit_ft": 37425,
-   "vissza_ft": 517425
+   "egyseg": 9.175,
+   "tet_ft": 485000,
+   "profit_ft": 45875,
+   "vissza_ft": 530875
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-30",
+   "t": "19:00",
+   "m": "Maccabi Netanya - Hapoel Beer Sheva",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Maccabi Netanya",
+   "o": 2.69,
+   "r": "N"
+  },
   {
    "d": "2026-11-29",
    "t": "22:00",
