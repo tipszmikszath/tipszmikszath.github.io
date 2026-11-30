@@ -1,35 +1,45 @@
 {
- "frissitve": "2026-11-30 00:15",
+ "frissitve": "2026-11-30 01:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 95,
-  "N": 43,
+  "tipp": 96,
+  "N": 44,
   "V": 47,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 6.135,
-  "tet_ft": 475000,
-  "profit_ft": 30675,
-  "vissza_ft": 505675
+  "egyseg": 7.485,
+  "tet_ft": 480000,
+  "profit_ft": 37425,
+  "vissza_ft": 517425
  },
  "honapok": [
   {
    "honap": "2026-11",
-   "tipp": 95,
-   "N": 43,
+   "tipp": 96,
+   "N": 44,
    "V": 47,
    "P": 2,
    "FN": 2,
    "FV": 1,
-   "egyseg": 6.135,
-   "tet_ft": 475000,
-   "profit_ft": 30675,
-   "vissza_ft": 505675
+   "egyseg": 7.485,
+   "tet_ft": 480000,
+   "profit_ft": 37425,
+   "vissza_ft": 517425
   }
  ],
  "tippek": [
+  {
+   "d": "2026-11-29",
+   "t": "22:00",
+   "m": "Velez Sarsfield - Ferro Carril Oeste",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Ferro Carril Oeste",
+   "o": 2.35,
+   "r": "N"
+  },
   {
    "d": "2026-11-29",
    "t": "14:00",
