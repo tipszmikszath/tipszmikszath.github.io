@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-01 22:15",
+ "frissitve": "2026-12-01 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 101,
+  "tipp": 102,
   "N": 46,
-  "V": 49,
+  "V": 50,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 9.075,
-  "tet_ft": 505000,
-  "profit_ft": 45375,
+  "egyseg": 8.075,
+  "tet_ft": 510000,
+  "profit_ft": 40375,
   "vissza_ft": 550375
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 4,
+   "tipp": 5,
    "N": 1,
-   "V": 2,
+   "V": 3,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -0.1,
-   "tet_ft": 20000,
-   "profit_ft": -500,
+   "egyseg": -1.1,
+   "tet_ft": 25000,
+   "profit_ft": -5500,
    "vissza_ft": 19500
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-01",
+   "t": "20:00",
+   "m": "Ponferradina - FC Andorra",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "FC Andorra",
+   "o": 3.0,
+   "r": "V"
+  },
   {
    "d": "2026-12-01",
    "t": "16:00",
