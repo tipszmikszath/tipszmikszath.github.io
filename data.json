@@ -1,20 +1,33 @@
 {
- "frissitve": "2026-12-01 12:15",
+ "frissitve": "2026-12-01 15:15",
  "pelda_tet": 5000,
- "fuggo": 0,
+ "fuggo": 1,
  "osszes": {
-  "tipp": 97,
+  "tipp": 98,
   "N": 45,
-  "V": 47,
+  "V": 48,
   "P": 2,
   "FN": 2,
   "FV": 1,
-  "egyseg": 9.175,
-  "tet_ft": 485000,
-  "profit_ft": 45875,
+  "egyseg": 8.175,
+  "tet_ft": 490000,
+  "profit_ft": 40875,
   "vissza_ft": 530875
  },
  "honapok": [
+  {
+   "honap": "2026-12",
+   "tipp": 1,
+   "N": 0,
+   "V": 1,
+   "P": 0,
+   "FN": 0,
+   "FV": 0,
+   "egyseg": -1.0,
+   "tet_ft": 5000,
+   "profit_ft": -5000,
+   "vissza_ft": 0
+  },
   {
    "honap": "2026-11",
    "tipp": 97,
@@ -30,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-01",
+   "t": "11:00",
+   "m": "Pohang - Shanghai Port",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Shanghai Port",
+   "o": 2.56,
+   "r": "V"
+  },
   {
    "d": "2026-11-30",
    "t": "19:00",
