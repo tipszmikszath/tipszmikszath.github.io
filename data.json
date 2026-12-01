@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-01 18:15",
+ "frissitve": "2026-12-01 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 100,
+  "tipp": 101,
   "N": 46,
-  "V": 48,
+  "V": 49,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 10.075,
-  "tet_ft": 500000,
-  "profit_ft": 50375,
+  "egyseg": 9.075,
+  "tet_ft": 505000,
+  "profit_ft": 45375,
   "vissza_ft": 550375
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 3,
+   "tipp": 4,
    "N": 1,
-   "V": 1,
+   "V": 2,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": 0.9,
-   "tet_ft": 15000,
-   "profit_ft": 4500,
+   "egyseg": -0.1,
+   "tet_ft": 20000,
+   "profit_ft": -500,
    "vissza_ft": 19500
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-01",
+   "t": "16:00",
+   "m": "Concordia Chiajna - CFR Cluj",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Concordia Chiajna",
+   "o": 2.73,
+   "r": "V"
+  },
   {
    "d": "2026-12-01",
    "t": "13:30",
