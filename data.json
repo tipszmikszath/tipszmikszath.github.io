@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-02 18:15",
+ "frissitve": "2026-12-02 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 102,
-  "N": 46,
-  "V": 50,
+  "tipp": 105,
+  "N": 47,
+  "V": 52,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 8.075,
-  "tet_ft": 510000,
-  "profit_ft": 40375,
-  "vissza_ft": 550375
+  "egyseg": 7.025,
+  "tet_ft": 525000,
+  "profit_ft": 35125,
+  "vissza_ft": 560125
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 5,
-   "N": 1,
-   "V": 3,
+   "tipp": 8,
+   "N": 2,
+   "V": 5,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -1.1,
-   "tet_ft": 25000,
-   "profit_ft": -5500,
-   "vissza_ft": 19500
+   "egyseg": -2.15,
+   "tet_ft": 40000,
+   "profit_ft": -10750,
+   "vissza_ft": 29250
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-02",
+   "t": "17:00",
+   "m": "Zlín - Plzen",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Plzen -1,25",
+   "o": 1.94,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "16:00",
+   "m": "Teleoptik Zemun - Partizan Belgrád",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.23,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "16:00",
+   "m": "Skenderbeu - Vora",
+   "s": "⚽ Foci",
+   "p": "Gólszám 2,5",
+   "tip": "Kevesebb, mint 2,5",
+   "o": 1.95,
+   "r": "N"
+  },
   {
    "d": "2026-12-01",
    "t": "20:00",
