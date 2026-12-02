@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-02 19:15",
+ "frissitve": "2026-12-02 20:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 105,
-  "N": 47,
+  "tipp": 106,
+  "N": 48,
   "V": 52,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 7.025,
-  "tet_ft": 525000,
-  "profit_ft": 35125,
-  "vissza_ft": 560125
+  "egyseg": 8.065,
+  "tet_ft": 530000,
+  "profit_ft": 40325,
+  "vissza_ft": 570325
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 8,
-   "N": 2,
+   "tipp": 9,
+   "N": 3,
    "V": 5,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -2.15,
-   "tet_ft": 40000,
-   "profit_ft": -10750,
-   "vissza_ft": 29250
+   "egyseg": -1.11,
+   "tet_ft": 45000,
+   "profit_ft": -5550,
+   "vissza_ft": 39450
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-02",
+   "t": "18:00",
+   "m": "Prievidza - Slovan Bratislava",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Slovan Bratislava",
+   "o": 2.04,
+   "r": "N"
+  },
   {
    "d": "2026-12-02",
    "t": "17:00",
