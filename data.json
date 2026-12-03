@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-03 20:15",
+ "frissitve": "2026-12-03 21:15",
  "pelda_tet": 5000,
- "fuggo": 0,
+ "fuggo": 1,
  "osszes": {
-  "tipp": 106,
+  "tipp": 107,
   "N": 48,
-  "V": 52,
+  "V": 53,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 8.065,
-  "tet_ft": 530000,
-  "profit_ft": 40325,
+  "egyseg": 7.065,
+  "tet_ft": 535000,
+  "profit_ft": 35325,
   "vissza_ft": 570325
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 9,
+   "tipp": 10,
    "N": 3,
-   "V": 5,
+   "V": 6,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -1.11,
-   "tet_ft": 45000,
-   "profit_ft": -5550,
+   "egyseg": -2.11,
+   "tet_ft": 50000,
+   "profit_ft": -10550,
    "vissza_ft": 39450
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-03",
+   "t": "19:00",
+   "m": "Fredericia - Bjerringbro-Silkeborg",
+   "s": "🤾 Kézilabda",
+   "p": "Hendikep",
+   "tip": "Fredericia -2,5",
+   "o": 2.18,
+   "r": "V"
+  },
   {
    "d": "2026-12-02",
    "t": "18:00",
