@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-03 22:15",
+ "frissitve": "2026-12-04 00:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 109,
-  "N": 49,
-  "V": 54,
+  "tipp": 116,
+  "N": 51,
+  "V": 59,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 7.845,
-  "tet_ft": 545000,
-  "profit_ft": 39225,
-  "vissza_ft": 584225
+  "egyseg": 5.335,
+  "tet_ft": 580000,
+  "profit_ft": 26675,
+  "vissza_ft": 606675
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 12,
-   "N": 4,
-   "V": 7,
+   "tipp": 19,
+   "N": 6,
+   "V": 12,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -1.33,
-   "tet_ft": 60000,
-   "profit_ft": -6650,
-   "vissza_ft": 53350
+   "egyseg": -3.84,
+   "tet_ft": 95000,
+   "profit_ft": -19200,
+   "vissza_ft": 75800
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,66 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-03",
+   "t": "20:45",
+   "m": "Bristol - Kapfenberg",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Bristol",
+   "o": 1.76,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "20:30",
+   "m": "Xamax - Servette",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.62,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "20:15",
+   "m": "Njardvik - Alftanes",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Njardvik",
+   "o": 2.38,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "20:15",
+   "m": "Stjarnan - Tindastoll",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Tindastoll",
+   "o": 2.66,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "20:15",
+   "m": "Armann - Sindri",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Armann",
+   "o": 2.73,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "20:00",
+   "m": "Lyngby - Nordsjaelland",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.85,
+   "r": "V"
+  },
   {
    "d": "2026-12-03",
    "t": "19:00",
@@ -71,6 +131,16 @@
    "p": "Mérkőzés győztese (1X2)",
    "tip": "Sporting Liesti",
    "o": 2.79,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "18:00",
+   "m": "Mursa Osijek - OK Maribor",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Mursa Osijek",
+   "o": 2.52,
    "r": "V"
   },
   {
