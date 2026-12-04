@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-04 21:15",
+ "frissitve": "2026-12-04 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 117,
+  "tipp": 118,
   "N": 51,
-  "V": 60,
+  "V": 61,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 4.335,
-  "tet_ft": 585000,
-  "profit_ft": 21675,
+  "egyseg": 3.335,
+  "tet_ft": 590000,
+  "profit_ft": 16675,
   "vissza_ft": 606675
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 20,
+   "tipp": 21,
    "N": 6,
-   "V": 13,
+   "V": 14,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -4.84,
-   "tet_ft": 100000,
-   "profit_ft": -24200,
+   "egyseg": -5.84,
+   "tet_ft": 105000,
+   "profit_ft": -29200,
    "vissza_ft": 75800
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-04",
+   "t": "19:04",
+   "m": "Köping - Lulea",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Köping",
+   "o": 2.97,
+   "r": "V"
+  },
   {
    "d": "2026-12-04",
    "t": "19:00",
