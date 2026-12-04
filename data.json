@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-04 20:15",
+ "frissitve": "2026-12-04 21:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 116,
+  "tipp": 117,
   "N": 51,
-  "V": 59,
+  "V": 60,
   "P": 2,
   "FN": 3,
   "FV": 1,
-  "egyseg": 5.335,
-  "tet_ft": 580000,
-  "profit_ft": 26675,
+  "egyseg": 4.335,
+  "tet_ft": 585000,
+  "profit_ft": 21675,
   "vissza_ft": 606675
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 19,
+   "tipp": 20,
    "N": 6,
-   "V": 12,
+   "V": 13,
    "P": 0,
    "FN": 1,
    "FV": 0,
-   "egyseg": -3.84,
-   "tet_ft": 95000,
-   "profit_ft": -19200,
+   "egyseg": -4.84,
+   "tet_ft": 100000,
+   "profit_ft": -24200,
    "vissza_ft": 75800
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-04",
+   "t": "19:00",
+   "m": "Kristianstad - Helsingborg",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 62,5",
+   "tip": "Több, mint 62,5",
+   "o": 1.88,
+   "r": "V"
+  },
   {
    "d": "2026-12-03",
    "t": "20:45",
