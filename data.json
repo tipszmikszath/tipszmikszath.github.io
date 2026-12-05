@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-05 22:15",
+ "frissitve": "2026-12-05 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 125,
-  "N": 55,
-  "V": 62,
+  "tipp": 128,
+  "N": 56,
+  "V": 64,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 6.435,
-  "tet_ft": 625000,
-  "profit_ft": 32175,
-  "vissza_ft": 657175
+  "egyseg": 5.765,
+  "tet_ft": 640000,
+  "profit_ft": 28825,
+  "vissza_ft": 668825
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 28,
-   "N": 10,
-   "V": 15,
+   "tipp": 31,
+   "N": 11,
+   "V": 17,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -2.74,
-   "tet_ft": 140000,
-   "profit_ft": -13700,
-   "vissza_ft": 126300
+   "egyseg": -3.41,
+   "tet_ft": 155000,
+   "profit_ft": -17050,
+   "vissza_ft": 137950
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-05",
+   "t": "20:30",
+   "m": "Urania Milano - Torino",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Torino",
+   "o": 1.53,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "20:00",
+   "m": "CD Cisneros Alter - Conqueridor Valencia",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "CD Cisneros Alter",
+   "o": 2.61,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "20:00",
+   "m": "Manta FC - Mushuc Runa",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Mushuc Runa",
+   "o": 2.33,
+   "r": "N"
+  },
   {
    "d": "2026-12-05",
    "t": "19:15",
