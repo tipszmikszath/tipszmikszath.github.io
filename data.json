@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-05 21:15",
+ "frissitve": "2026-12-05 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 124,
-  "N": 54,
+  "tipp": 125,
+  "N": 55,
   "V": 62,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 5.445,
-  "tet_ft": 620000,
-  "profit_ft": 27225,
-  "vissza_ft": 647225
+  "egyseg": 6.435,
+  "tet_ft": 625000,
+  "profit_ft": 32175,
+  "vissza_ft": 657175
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 27,
-   "N": 9,
+   "tipp": 28,
+   "N": 10,
    "V": 15,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -3.73,
-   "tet_ft": 135000,
-   "profit_ft": -18650,
-   "vissza_ft": 116350
+   "egyseg": -2.74,
+   "tet_ft": 140000,
+   "profit_ft": -13700,
+   "vissza_ft": 126300
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-05",
+   "t": "19:15",
+   "m": "Nyíregyháza - MTK",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Nyíregyháza",
+   "o": 1.99,
+   "r": "N"
+  },
   {
    "d": "2026-12-05",
    "t": "18:00",
