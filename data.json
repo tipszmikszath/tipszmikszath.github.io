@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-05 08:15",
+ "frissitve": "2026-12-05 09:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 118,
+  "tipp": 120,
   "N": 51,
-  "V": 61,
+  "V": 62,
   "P": 2,
-  "FN": 3,
+  "FN": 4,
   "FV": 1,
-  "egyseg": 3.335,
-  "tet_ft": 590000,
-  "profit_ft": 16675,
-  "vissza_ft": 606675
+  "egyseg": 2.825,
+  "tet_ft": 600000,
+  "profit_ft": 14125,
+  "vissza_ft": 614125
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 21,
+   "tipp": 23,
    "N": 6,
-   "V": 14,
+   "V": 15,
    "P": 0,
-   "FN": 1,
+   "FN": 2,
    "FV": 0,
-   "egyseg": -5.84,
-   "tet_ft": 105000,
-   "profit_ft": -29200,
-   "vissza_ft": 75800
+   "egyseg": -6.35,
+   "tet_ft": 115000,
+   "profit_ft": -31750,
+   "vissza_ft": 83250
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-05",
+   "t": "06:00",
+   "m": "Anyang - Gwangju",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Anyang -0,75",
+   "o": 1.98,
+   "r": "FN"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "06:00",
+   "m": "Jeju - Bucheon",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.23,
+   "r": "V"
+  },
   {
    "d": "2026-12-04",
    "t": "19:04",
