@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-05 18:15",
+ "frissitve": "2026-12-05 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 120,
-  "N": 51,
+  "tipp": 122,
+  "N": 52,
   "V": 62,
-  "P": 2,
+  "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 2.825,
-  "tet_ft": 600000,
-  "profit_ft": 14125,
-  "vissza_ft": 614125
+  "egyseg": 3.675,
+  "tet_ft": 610000,
+  "profit_ft": 18375,
+  "vissza_ft": 628375
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 23,
-   "N": 6,
+   "tipp": 25,
+   "N": 7,
    "V": 15,
-   "P": 0,
+   "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -6.35,
-   "tet_ft": 115000,
-   "profit_ft": -31750,
-   "vissza_ft": 83250
+   "egyseg": -5.5,
+   "tet_ft": 125000,
+   "profit_ft": -27500,
+   "vissza_ft": 97500
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-05",
+   "t": "17:00",
+   "m": "Sandefjord - Arendal",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 56,5",
+   "tip": "Több, mint 56,5",
+   "o": 1.85,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "16:00",
+   "m": "Crvena zvezda - Zeleznicar Pancevo",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.14,
+   "r": "P"
+  },
   {
    "d": "2026-12-05",
    "t": "06:00",
