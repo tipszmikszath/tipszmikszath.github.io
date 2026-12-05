@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-05 19:15",
+ "frissitve": "2026-12-05 20:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 122,
-  "N": 52,
+  "tipp": 124,
+  "N": 54,
   "V": 62,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 3.675,
-  "tet_ft": 610000,
-  "profit_ft": 18375,
-  "vissza_ft": 628375
+  "egyseg": 5.445,
+  "tet_ft": 620000,
+  "profit_ft": 27225,
+  "vissza_ft": 647225
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 25,
-   "N": 7,
+   "tipp": 27,
+   "N": 9,
    "V": 15,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -5.5,
-   "tet_ft": 125000,
-   "profit_ft": -27500,
-   "vissza_ft": 97500
+   "egyseg": -3.73,
+   "tet_ft": 135000,
+   "profit_ft": -18650,
+   "vissza_ft": 116350
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-05",
+   "t": "18:00",
+   "m": "Jicin - Nove Veseli",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 59,5",
+   "tip": "Kevesebb, mint 59,5",
+   "o": 1.88,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "18:00",
+   "m": "Thun - Winterthur",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 61,5",
+   "tip": "Kevesebb, mint 61,5",
+   "o": 1.89,
+   "r": "N"
+  },
   {
    "d": "2026-12-05",
    "t": "17:00",
