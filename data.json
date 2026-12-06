@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-06 08:15",
+ "frissitve": "2026-12-06 09:15",
  "pelda_tet": 5000,
- "fuggo": 0,
+ "fuggo": 1,
  "osszes": {
-  "tipp": 128,
-  "N": 56,
+  "tipp": 129,
+  "N": 57,
   "V": 64,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 5.765,
-  "tet_ft": 640000,
-  "profit_ft": 28825,
-  "vissza_ft": 668825
+  "egyseg": 6.695,
+  "tet_ft": 645000,
+  "profit_ft": 33475,
+  "vissza_ft": 678475
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 31,
-   "N": 11,
+   "tipp": 32,
+   "N": 12,
    "V": 17,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -3.41,
-   "tet_ft": 155000,
-   "profit_ft": -17050,
-   "vissza_ft": 137950
+   "egyseg": -2.48,
+   "tet_ft": 160000,
+   "profit_ft": -12400,
+   "vissza_ft": 147600
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-06",
+   "t": "05:35",
+   "m": "Saga Ballooners - Shimane",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Saga Ballooners +7,5",
+   "o": 1.93,
+   "r": "N"
+  },
   {
    "d": "2026-12-05",
    "t": "20:30",
