@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-06 12:15",
+ "frissitve": "2026-12-06 13:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 129,
+  "tipp": 130,
   "N": 57,
-  "V": 64,
+  "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 6.695,
-  "tet_ft": 645000,
-  "profit_ft": 33475,
+  "egyseg": 5.695,
+  "tet_ft": 650000,
+  "profit_ft": 28475,
   "vissza_ft": 678475
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 32,
+   "tipp": 33,
    "N": 12,
-   "V": 17,
+   "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -2.48,
-   "tet_ft": 160000,
-   "profit_ft": -12400,
+   "egyseg": -3.48,
+   "tet_ft": 165000,
+   "profit_ft": -17400,
    "vissza_ft": 147600
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-06",
+   "t": "10:00",
+   "m": "Hsinchu Lioneers - New Taipei CTBC",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "New Taipei CTBC",
+   "o": 2.02,
+   "r": "V"
+  },
   {
    "d": "2026-12-06",
    "t": "05:35",
