@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-06 14:15",
+ "frissitve": "2026-12-06 15:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 130,
-  "N": 57,
+  "tipp": 131,
+  "N": 58,
   "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 5.695,
-  "tet_ft": 650000,
-  "profit_ft": 28475,
-  "vissza_ft": 678475
+  "egyseg": 6.225,
+  "tet_ft": 655000,
+  "profit_ft": 31125,
+  "vissza_ft": 686125
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 33,
-   "N": 12,
+   "tipp": 34,
+   "N": 13,
    "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -3.48,
-   "tet_ft": 165000,
-   "profit_ft": -17400,
-   "vissza_ft": 147600
+   "egyseg": -2.95,
+   "tet_ft": 170000,
+   "profit_ft": -14750,
+   "vissza_ft": 155250
   },
   {
    "honap": "2026-11",
@@ -52,6 +52,16 @@
    "tip": "New Taipei CTBC",
    "o": 2.02,
    "r": "V"
+  },
+  {
+   "d": "2026-12-06",
+   "t": "06:00",
+   "m": "Cheonan Skywalkers - Incheon Air Jumbos",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Cheonan Skywalkers",
+   "o": 1.53,
+   "r": "N"
   },
   {
    "d": "2026-12-06",
