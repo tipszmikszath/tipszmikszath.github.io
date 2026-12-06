@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-06 18:15",
+ "frissitve": "2026-12-06 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 132,
-  "N": 59,
+  "tipp": 133,
+  "N": 60,
   "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 7.485,
-  "tet_ft": 660000,
-  "profit_ft": 37425,
-  "vissza_ft": 697425
+  "egyseg": 8.415,
+  "tet_ft": 665000,
+  "profit_ft": 42075,
+  "vissza_ft": 707075
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 35,
-   "N": 14,
+   "tipp": 36,
+   "N": 15,
    "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -1.69,
-   "tet_ft": 175000,
-   "profit_ft": -8450,
-   "vissza_ft": 166550
+   "egyseg": -0.76,
+   "tet_ft": 180000,
+   "profit_ft": -3800,
+   "vissza_ft": 176200
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-06",
+   "t": "16:00",
+   "m": "Körfez Basket - Cayirova",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Körfez Basket",
+   "o": 1.93,
+   "r": "N"
+  },
   {
    "d": "2026-12-06",
    "t": "13:00",
