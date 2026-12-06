@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-06 15:15",
+ "frissitve": "2026-12-06 16:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 131,
-  "N": 58,
+  "tipp": 132,
+  "N": 59,
   "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 6.225,
-  "tet_ft": 655000,
-  "profit_ft": 31125,
-  "vissza_ft": 686125
+  "egyseg": 7.485,
+  "tet_ft": 660000,
+  "profit_ft": 37425,
+  "vissza_ft": 697425
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 34,
-   "N": 13,
+   "tipp": 35,
+   "N": 14,
    "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -2.95,
-   "tet_ft": 170000,
-   "profit_ft": -14750,
-   "vissza_ft": 155250
+   "egyseg": -1.69,
+   "tet_ft": 175000,
+   "profit_ft": -8450,
+   "vissza_ft": 166550
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-06",
+   "t": "13:00",
+   "m": "Ararat Jereván - Noah Jereván",
+   "s": "⚽ Foci",
+   "p": "Gólszám 2,5",
+   "tip": "Kevesebb, mint 2,5",
+   "o": 2.26,
+   "r": "N"
+  },
   {
    "d": "2026-12-06",
    "t": "10:00",
