@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-07 00:15",
+ "frissitve": "2026-12-07 01:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 133,
-  "N": 60,
+  "tipp": 134,
+  "N": 61,
   "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 8.415,
-  "tet_ft": 665000,
-  "profit_ft": 42075,
-  "vissza_ft": 707075
+  "egyseg": 9.795,
+  "tet_ft": 670000,
+  "profit_ft": 48975,
+  "vissza_ft": 718975
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 36,
-   "N": 15,
+   "tipp": 37,
+   "N": 16,
    "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": -0.76,
-   "tet_ft": 180000,
-   "profit_ft": -3800,
-   "vissza_ft": 176200
+   "egyseg": 0.62,
+   "tet_ft": 185000,
+   "profit_ft": 3100,
+   "vissza_ft": 188100
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-06",
+   "t": "22:00",
+   "m": "Cobresal - Colo Colo",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.38,
+   "r": "N"
+  },
   {
    "d": "2026-12-06",
    "t": "16:00",
