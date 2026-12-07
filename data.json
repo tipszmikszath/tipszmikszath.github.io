@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-07 18:15",
+ "frissitve": "2026-12-07 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 134,
-  "N": 61,
+  "tipp": 135,
+  "N": 62,
   "V": 65,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 9.795,
-  "tet_ft": 670000,
-  "profit_ft": 48975,
-  "vissza_ft": 718975
+  "egyseg": 11.615,
+  "tet_ft": 675000,
+  "profit_ft": 58075,
+  "vissza_ft": 733075
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 37,
-   "N": 16,
+   "tipp": 38,
+   "N": 17,
    "V": 18,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 0.62,
-   "tet_ft": 185000,
-   "profit_ft": 3100,
-   "vissza_ft": 188100
+   "egyseg": 2.44,
+   "tet_ft": 190000,
+   "profit_ft": 12200,
+   "vissza_ft": 202200
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-07",
+   "t": "16:00",
+   "m": "NE Megarida - Lavrio",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Lavrio",
+   "o": 2.82,
+   "r": "N"
+  },
   {
    "d": "2026-12-06",
    "t": "22:00",
