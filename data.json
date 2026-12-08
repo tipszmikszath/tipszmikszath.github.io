@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-08 21:15",
+ "frissitve": "2026-12-08 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 137,
+  "tipp": 138,
   "N": 63,
-  "V": 66,
+  "V": 67,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 12.445,
-  "tet_ft": 685000,
-  "profit_ft": 62225,
+  "egyseg": 11.445,
+  "tet_ft": 690000,
+  "profit_ft": 57225,
   "vissza_ft": 747225
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 40,
+   "tipp": 41,
    "N": 18,
-   "V": 19,
+   "V": 20,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 3.27,
-   "tet_ft": 200000,
-   "profit_ft": 16350,
+   "egyseg": 2.27,
+   "tet_ft": 205000,
+   "profit_ft": 11350,
    "vissza_ft": 216350
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-08",
+   "t": "19:00",
+   "m": "BC Vienna - Parnu",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Parnu",
+   "o": 3.95,
+   "r": "V"
+  },
   {
    "d": "2026-12-08",
    "t": "18:00",
