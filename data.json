@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-08 23:15",
+ "frissitve": "2026-12-09 00:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 139,
-  "N": 63,
+  "tipp": 140,
+  "N": 64,
   "V": 68,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 10.445,
-  "tet_ft": 695000,
-  "profit_ft": 52225,
-  "vissza_ft": 747225
+  "egyseg": 11.315,
+  "tet_ft": 700000,
+  "profit_ft": 56575,
+  "vissza_ft": 756575
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 42,
-   "N": 18,
+   "tipp": 43,
+   "N": 19,
    "V": 21,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 1.27,
-   "tet_ft": 210000,
-   "profit_ft": 6350,
-   "vissza_ft": 216350
+   "egyseg": 2.14,
+   "tet_ft": 215000,
+   "profit_ft": 10700,
+   "vissza_ft": 225700
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-08",
+   "t": "21:00",
+   "m": "Tenerife - London Lions",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Tenerife -12,5",
+   "o": 1.87,
+   "r": "N"
+  },
   {
    "d": "2026-12-08",
    "t": "20:20",
