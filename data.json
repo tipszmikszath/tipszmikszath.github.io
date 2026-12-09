@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-09 22:15",
+ "frissitve": "2026-12-09 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 143,
+  "tipp": 144,
   "N": 66,
-  "V": 69,
+  "V": 70,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 12.575,
-  "tet_ft": 715000,
-  "profit_ft": 62875,
+  "egyseg": 11.575,
+  "tet_ft": 720000,
+  "profit_ft": 57875,
   "vissza_ft": 777875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 46,
+   "tipp": 47,
    "N": 21,
-   "V": 22,
+   "V": 23,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 3.4,
-   "tet_ft": 230000,
-   "profit_ft": 17000,
+   "egyseg": 2.4,
+   "tet_ft": 235000,
+   "profit_ft": 12000,
    "vissza_ft": 247000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-09",
+   "t": "20:00",
+   "m": "Modena - Halkbank Ankara",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Modena",
+   "o": 1.64,
+   "r": "V"
+  },
   {
    "d": "2026-12-09",
    "t": "15:20",
