@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-09 17:15",
+ "frissitve": "2026-12-09 18:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 142,
-  "N": 65,
+  "tipp": 143,
+  "N": 66,
   "V": 69,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 11.645,
-  "tet_ft": 710000,
-  "profit_ft": 58225,
-  "vissza_ft": 768225
+  "egyseg": 12.575,
+  "tet_ft": 715000,
+  "profit_ft": 62875,
+  "vissza_ft": 777875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 45,
-   "N": 20,
+   "tipp": 46,
+   "N": 21,
    "V": 22,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 2.47,
-   "tet_ft": 225000,
-   "profit_ft": 12350,
-   "vissza_ft": 237350
+   "egyseg": 3.4,
+   "tet_ft": 230000,
+   "profit_ft": 17000,
+   "vissza_ft": 247000
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-09",
+   "t": "15:20",
+   "m": "Rei Sakamoto - J. Kumstat",
+   "s": "🎾 Tenisz",
+   "p": "Hendikep (játékszám)",
+   "tip": "J. Kumstat +1,5",
+   "o": 1.93,
+   "r": "N"
+  },
   {
    "d": "2026-12-09",
    "t": "12:35",
