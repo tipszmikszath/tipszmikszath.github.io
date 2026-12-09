@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-09 23:15",
+ "frissitve": "2026-12-10 00:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 144,
+  "tipp": 145,
   "N": 66,
   "V": 70,
-  "P": 3,
+  "P": 4,
   "FN": 4,
   "FV": 1,
   "egyseg": 11.575,
-  "tet_ft": 720000,
+  "tet_ft": 725000,
   "profit_ft": 57875,
-  "vissza_ft": 777875
+  "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 47,
+   "tipp": 48,
    "N": 21,
    "V": 23,
-   "P": 1,
+   "P": 2,
    "FN": 2,
    "FV": 0,
    "egyseg": 2.4,
-   "tet_ft": 235000,
+   "tet_ft": 240000,
    "profit_ft": 12000,
-   "vissza_ft": 247000
+   "vissza_ft": 252000
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-09",
+   "t": "21:00",
+   "m": "Liverpool - Porto",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.08,
+   "r": "P"
+  },
   {
    "d": "2026-12-09",
    "t": "20:00",
