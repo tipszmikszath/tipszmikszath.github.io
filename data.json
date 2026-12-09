@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-09 02:15",
+ "frissitve": "2026-12-09 03:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 140,
-  "N": 64,
+  "tipp": 141,
+  "N": 65,
   "V": 68,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 11.315,
-  "tet_ft": 700000,
-  "profit_ft": 56575,
-  "vissza_ft": 756575
+  "egyseg": 12.645,
+  "tet_ft": 705000,
+  "profit_ft": 63225,
+  "vissza_ft": 768225
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 43,
-   "N": 19,
+   "tipp": 44,
+   "N": 20,
    "V": 21,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 2.14,
-   "tet_ft": 215000,
-   "profit_ft": 10700,
-   "vissza_ft": 225700
+   "egyseg": 3.47,
+   "tet_ft": 220000,
+   "profit_ft": 17350,
+   "vissza_ft": 237350
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-09",
+   "t": "00:00",
+   "m": "Osasco - Uniao Corinthians",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Osasco",
+   "o": 2.33,
+   "r": "N"
+  },
   {
    "d": "2026-12-08",
    "t": "21:00",
