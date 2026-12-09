@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-09 14:15",
+ "frissitve": "2026-12-09 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 141,
+  "tipp": 142,
   "N": 65,
-  "V": 68,
+  "V": 69,
   "P": 3,
   "FN": 4,
   "FV": 1,
-  "egyseg": 12.645,
-  "tet_ft": 705000,
-  "profit_ft": 63225,
+  "egyseg": 11.645,
+  "tet_ft": 710000,
+  "profit_ft": 58225,
   "vissza_ft": 768225
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 44,
+   "tipp": 45,
    "N": 20,
-   "V": 21,
+   "V": 22,
    "P": 1,
    "FN": 2,
    "FV": 0,
-   "egyseg": 3.47,
-   "tet_ft": 220000,
-   "profit_ft": 17350,
+   "egyseg": 2.47,
+   "tet_ft": 225000,
+   "profit_ft": 12350,
    "vissza_ft": 237350
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-09",
+   "t": "12:35",
+   "m": "Shenzhen - Jiangsu Dragons",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Jiangsu Dragons",
+   "o": 2.65,
+   "r": "V"
+  },
   {
    "d": "2026-12-09",
    "t": "00:00",
