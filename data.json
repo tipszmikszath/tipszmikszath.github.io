@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-10 21:15",
+ "frissitve": "2026-12-10 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 145,
+  "tipp": 146,
   "N": 66,
-  "V": 70,
+  "V": 71,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 11.575,
-  "tet_ft": 725000,
-  "profit_ft": 57875,
+  "egyseg": 10.575,
+  "tet_ft": 730000,
+  "profit_ft": 52875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 48,
+   "tipp": 49,
    "N": 21,
-   "V": 23,
+   "V": 24,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": 2.4,
-   "tet_ft": 240000,
-   "profit_ft": 12000,
+   "egyseg": 1.4,
+   "tet_ft": 245000,
+   "profit_ft": 7000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-10",
+   "t": "19:00",
+   "m": "Jona - Akaa",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Akaa",
+   "o": 1.88,
+   "r": "V"
+  },
   {
    "d": "2026-12-09",
    "t": "21:00",
