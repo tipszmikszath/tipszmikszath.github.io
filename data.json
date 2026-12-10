@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-10 22:15",
+ "frissitve": "2026-12-10 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 146,
+  "tipp": 147,
   "N": 66,
-  "V": 71,
+  "V": 72,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 10.575,
-  "tet_ft": 730000,
-  "profit_ft": 52875,
+  "egyseg": 9.575,
+  "tet_ft": 735000,
+  "profit_ft": 47875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 49,
+   "tipp": 50,
    "N": 21,
-   "V": 24,
+   "V": 25,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": 1.4,
-   "tet_ft": 245000,
-   "profit_ft": 7000,
+   "egyseg": 0.4,
+   "tet_ft": 250000,
+   "profit_ft": 2000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-10",
+   "t": "20:00",
+   "m": "Breogan Lugo - Bilbao",
+   "s": "🏀 Kosárlabda",
+   "p": "Pontszám 196,5",
+   "tip": "Több, mint 196,5",
+   "o": 1.92,
+   "r": "V"
+  },
   {
    "d": "2026-12-10",
    "t": "19:00",
