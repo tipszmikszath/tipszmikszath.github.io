@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-11 16:15",
+ "frissitve": "2026-12-11 17:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 147,
+  "tipp": 148,
   "N": 66,
-  "V": 72,
+  "V": 73,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 9.575,
-  "tet_ft": 735000,
-  "profit_ft": 47875,
+  "egyseg": 8.575,
+  "tet_ft": 740000,
+  "profit_ft": 42875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 50,
+   "tipp": 51,
    "N": 21,
-   "V": 25,
+   "V": 26,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": 0.4,
-   "tet_ft": 250000,
-   "profit_ft": 2000,
+   "egyseg": -0.6,
+   "tet_ft": 255000,
+   "profit_ft": -3000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-11",
+   "t": "15:10",
+   "m": "M. Kouame - Rei Sakamoto",
+   "s": "🎾 Tenisz",
+   "p": "Hendikep (játékszám)",
+   "tip": "M. Kouame +1,5",
+   "o": 1.77,
+   "r": "V"
+  },
   {
    "d": "2026-12-10",
    "t": "20:00",
