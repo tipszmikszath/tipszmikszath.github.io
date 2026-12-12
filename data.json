@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-12 22:15",
+ "frissitve": "2026-12-12 23:18",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 159,
-  "N": 69,
+  "tipp": 160,
+  "N": 70,
   "V": 78,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 6.96,
-  "tet_ft": 795000,
-  "profit_ft": 34800,
-  "vissza_ft": 829800
+  "egyseg": 8.41,
+  "tet_ft": 800000,
+  "profit_ft": 42050,
+  "vissza_ft": 842050
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 62,
-   "N": 24,
+   "tipp": 63,
+   "N": 25,
    "V": 31,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -2.215,
-   "tet_ft": 310000,
-   "profit_ft": -11075,
-   "vissza_ft": 298925
+   "egyseg": -0.765,
+   "tet_ft": 315000,
+   "profit_ft": -3825,
+   "vissza_ft": 311175
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "20:45",
+   "m": "Zulte Waregem - Standard Liege",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Több, mint 3",
+   "o": 2.45,
+   "r": "N"
+  },
   {
    "d": "2026-12-12",
    "t": "16:00",
