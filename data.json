@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-12 17:15",
+ "frissitve": "2026-12-12 18:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 155,
+  "tipp": 156,
   "N": 68,
   "V": 77,
-  "P": 4,
+  "P": 5,
   "FN": 5,
   "FV": 1,
   "egyseg": 7.09,
-  "tet_ft": 775000,
+  "tet_ft": 780000,
   "profit_ft": 35450,
-  "vissza_ft": 810450
+  "vissza_ft": 815450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 58,
+   "tipp": 59,
    "N": 23,
    "V": 30,
-   "P": 2,
+   "P": 3,
    "FN": 3,
    "FV": 0,
    "egyseg": -2.085,
-   "tet_ft": 290000,
+   "tet_ft": 295000,
    "profit_ft": -10425,
-   "vissza_ft": 279575
+   "vissza_ft": 284575
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "15:25",
+   "m": "Al-Ettifaq - Al-Hazem",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.79,
+   "r": "P"
+  },
   {
    "d": "2026-12-12",
    "t": "13:45",
