@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-12 10:15",
+ "frissitve": "2026-12-12 11:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 149,
+  "tipp": 150,
   "N": 66,
-  "V": 74,
+  "V": 75,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 7.575,
-  "tet_ft": 745000,
-  "profit_ft": 37875,
+  "egyseg": 6.575,
+  "tet_ft": 750000,
+  "profit_ft": 32875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 52,
+   "tipp": 53,
    "N": 21,
-   "V": 27,
+   "V": 28,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": -1.6,
-   "tet_ft": 260000,
-   "profit_ft": -8000,
+   "egyseg": -2.6,
+   "tet_ft": 265000,
+   "profit_ft": -13000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "08:05",
+   "m": "Nagasaki Velca - Shiga",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Shiga",
+   "o": 2.64,
+   "r": "V"
+  },
   {
    "d": "2026-12-12",
    "t": "07:30",
