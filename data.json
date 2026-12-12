@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-12 18:15",
+ "frissitve": "2026-12-12 20:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 156,
-  "N": 68,
-  "V": 77,
-  "P": 5,
+  "tipp": 159,
+  "N": 69,
+  "V": 78,
+  "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 7.09,
-  "tet_ft": 780000,
-  "profit_ft": 35450,
-  "vissza_ft": 815450
+  "egyseg": 6.96,
+  "tet_ft": 795000,
+  "profit_ft": 34800,
+  "vissza_ft": 829800
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 59,
-   "N": 23,
-   "V": 30,
-   "P": 3,
+   "tipp": 62,
+   "N": 24,
+   "V": 31,
+   "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -2.085,
-   "tet_ft": 295000,
-   "profit_ft": -10425,
-   "vissza_ft": 284575
+   "egyseg": -2.215,
+   "tet_ft": 310000,
+   "profit_ft": -11075,
+   "vissza_ft": 298925
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "16:00",
+   "m": "Corvinul Hunedoara - Botosani",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Több, mint 3",
+   "o": 2.33,
+   "r": "P"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "16:00",
+   "m": "Spartans Edinburgh - Stirling Albion",
+   "s": "⚽ Foci",
+   "p": "Gólszám 3,5",
+   "tip": "Kevesebb, mint 3,5",
+   "o": 2.12,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "16:00",
+   "m": "Salford City - Colchester",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.87,
+   "r": "N"
+  },
   {
    "d": "2026-12-12",
    "t": "15:25",
