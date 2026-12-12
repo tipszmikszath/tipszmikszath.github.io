@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-12 09:15",
+ "frissitve": "2026-12-12 10:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 148,
+  "tipp": 149,
   "N": 66,
-  "V": 73,
+  "V": 74,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 8.575,
-  "tet_ft": 740000,
-  "profit_ft": 42875,
+  "egyseg": 7.575,
+  "tet_ft": 745000,
+  "profit_ft": 37875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 51,
+   "tipp": 52,
    "N": 21,
-   "V": 26,
+   "V": 27,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": -0.6,
-   "tet_ft": 255000,
-   "profit_ft": -3000,
+   "egyseg": -1.6,
+   "tet_ft": 260000,
+   "profit_ft": -8000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "07:30",
+   "m": "Cairns - Brisbane",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Cairns",
+   "o": 1.58,
+   "r": "V"
+  },
   {
    "d": "2026-12-11",
    "t": "15:10",
