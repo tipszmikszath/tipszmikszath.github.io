@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-12 14:15",
+ "frissitve": "2026-12-12 16:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 152,
-  "N": 66,
+  "tipp": 155,
+  "N": 68,
   "V": 77,
   "P": 4,
-  "FN": 4,
+  "FN": 5,
   "FV": 1,
-  "egyseg": 4.575,
-  "tet_ft": 760000,
-  "profit_ft": 22875,
-  "vissza_ft": 782875
+  "egyseg": 7.09,
+  "tet_ft": 775000,
+  "profit_ft": 35450,
+  "vissza_ft": 810450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 55,
-   "N": 21,
+   "tipp": 58,
+   "N": 23,
    "V": 30,
    "P": 2,
-   "FN": 2,
+   "FN": 3,
    "FV": 0,
-   "egyseg": -4.6,
-   "tet_ft": 275000,
-   "profit_ft": -23000,
-   "vissza_ft": 252000
+   "egyseg": -2.085,
+   "tet_ft": 290000,
+   "profit_ft": -10425,
+   "vissza_ft": 279575
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "13:45",
+   "m": "Bani Yas - Shabab Al-Ahli (UAE)",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Shabab Al-Ahli (UAE) -0,75",
+   "o": 1.98,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "13:30",
+   "m": "Csíkszereda - Farul Constanta",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,75",
+   "tip": "Több, mint 2,75",
+   "o": 2.23,
+   "r": "FN"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "12:35",
+   "m": "Zhejiang Golden Bulls - Liaoning",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Zhejiang Golden Bulls -7,5",
+   "o": 1.92,
+   "r": "N"
+  },
   {
    "d": "2026-12-12",
    "t": "11:30",
