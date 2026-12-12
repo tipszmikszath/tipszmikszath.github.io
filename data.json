@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-12 13:15",
+ "frissitve": "2026-12-12 14:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 151,
+  "tipp": 152,
   "N": 66,
-  "V": 76,
+  "V": 77,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 5.575,
-  "tet_ft": 755000,
-  "profit_ft": 27875,
+  "egyseg": 4.575,
+  "tet_ft": 760000,
+  "profit_ft": 22875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 54,
+   "tipp": 55,
    "N": 21,
-   "V": 29,
+   "V": 30,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": -3.6,
-   "tet_ft": 270000,
-   "profit_ft": -18000,
+   "egyseg": -4.6,
+   "tet_ft": 275000,
+   "profit_ft": -23000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "11:30",
+   "m": "Keciörengücü - Mardin 1969",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Mardin 1969 +0,5",
+   "o": 2.04,
+   "r": "V"
+  },
   {
    "d": "2026-12-12",
    "t": "10:05",
