@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-12 12:15",
+ "frissitve": "2026-12-12 13:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 150,
+  "tipp": 151,
   "N": 66,
-  "V": 75,
+  "V": 76,
   "P": 4,
   "FN": 4,
   "FV": 1,
-  "egyseg": 6.575,
-  "tet_ft": 750000,
-  "profit_ft": 32875,
+  "egyseg": 5.575,
+  "tet_ft": 755000,
+  "profit_ft": 27875,
   "vissza_ft": 782875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 53,
+   "tipp": 54,
    "N": 21,
-   "V": 28,
+   "V": 29,
    "P": 2,
    "FN": 2,
    "FV": 0,
-   "egyseg": -2.6,
-   "tet_ft": 265000,
-   "profit_ft": -13000,
+   "egyseg": -3.6,
+   "tet_ft": 270000,
+   "profit_ft": -18000,
    "vissza_ft": 252000
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-12",
+   "t": "10:05",
+   "m": "Hiroshima - Mikawa Seahorses",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Mikawa Seahorses",
+   "o": 2.2,
+   "r": "V"
+  },
   {
    "d": "2026-12-12",
    "t": "08:05",
