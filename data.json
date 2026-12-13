@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-13 16:15",
+ "frissitve": "2026-12-13 18:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 164,
+  "tipp": 165,
   "N": 72,
-  "V": 80,
+  "V": 81,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 7.63,
-  "tet_ft": 820000,
-  "profit_ft": 38150,
+  "egyseg": 6.63,
+  "tet_ft": 825000,
+  "profit_ft": 33150,
   "vissza_ft": 858150
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 67,
+   "tipp": 68,
    "N": 27,
-   "V": 33,
+   "V": 34,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -1.545,
-   "tet_ft": 335000,
-   "profit_ft": -7725,
+   "egyseg": -2.545,
+   "tet_ft": 340000,
+   "profit_ft": -12725,
    "vissza_ft": 327275
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-13",
+   "t": "15:00",
+   "m": "Gwardia Opole - Legionowo",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 60,5",
+   "tip": "Kevesebb, mint 60,5",
+   "o": 1.8,
+   "r": "V"
+  },
   {
    "d": "2026-12-13",
    "t": "14:30",
