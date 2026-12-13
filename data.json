@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-13 12:15",
+ "frissitve": "2026-12-13 14:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 161,
+  "tipp": 162,
   "N": 71,
-  "V": 78,
+  "V": 79,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 9.06,
-  "tet_ft": 805000,
-  "profit_ft": 45300,
+  "egyseg": 8.06,
+  "tet_ft": 810000,
+  "profit_ft": 40300,
   "vissza_ft": 850300
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 64,
+   "tipp": 65,
    "N": 26,
-   "V": 31,
+   "V": 32,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -0.115,
-   "tet_ft": 320000,
-   "profit_ft": -575,
+   "egyseg": -1.115,
+   "tet_ft": 325000,
+   "profit_ft": -5575,
    "vissza_ft": 319425
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-13",
+   "t": "11:00",
+   "m": "Szpartak Várna - Dobrudzsa Dobrics",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.07,
+   "r": "V"
+  },
   {
    "d": "2026-12-13",
    "t": "10:00",
