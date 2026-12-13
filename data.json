@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-13 11:15",
+ "frissitve": "2026-12-13 12:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 160,
-  "N": 70,
+  "tipp": 161,
+  "N": 71,
   "V": 78,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 8.41,
-  "tet_ft": 800000,
-  "profit_ft": 42050,
-  "vissza_ft": 842050
+  "egyseg": 9.06,
+  "tet_ft": 805000,
+  "profit_ft": 45300,
+  "vissza_ft": 850300
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 63,
-   "N": 25,
+   "tipp": 64,
+   "N": 26,
    "V": 31,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -0.765,
-   "tet_ft": 315000,
-   "profit_ft": -3825,
-   "vissza_ft": 311175
+   "egyseg": -0.115,
+   "tet_ft": 320000,
+   "profit_ft": -575,
+   "vissza_ft": 319425
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-13",
+   "t": "10:00",
+   "m": "M. Borisiouk - H. Heck",
+   "s": "🎾 Tenisz",
+   "p": "Mérkőzés győztese",
+   "tip": "M. Borisiouk",
+   "o": 1.65,
+   "r": "N"
+  },
   {
    "d": "2026-12-12",
    "t": "20:45",
