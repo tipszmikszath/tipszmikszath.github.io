@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-13 18:15",
+ "frissitve": "2026-12-13 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 165,
-  "N": 72,
+  "tipp": 166,
+  "N": 73,
   "V": 81,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 6.63,
-  "tet_ft": 825000,
-  "profit_ft": 33150,
-  "vissza_ft": 858150
+  "egyseg": 7.67,
+  "tet_ft": 830000,
+  "profit_ft": 38350,
+  "vissza_ft": 868350
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 68,
-   "N": 27,
+   "tipp": 69,
+   "N": 28,
    "V": 34,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -2.545,
-   "tet_ft": 340000,
-   "profit_ft": -12725,
-   "vissza_ft": 327275
+   "egyseg": -1.505,
+   "tet_ft": 345000,
+   "profit_ft": -7525,
+   "vissza_ft": 337475
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-13",
+   "t": "16:30",
+   "m": "Bergischer - Magdeburg",
+   "s": "🤾 Kézilabda",
+   "p": "Hendikep",
+   "tip": "Magdeburg -6,5",
+   "o": 2.04,
+   "r": "N"
+  },
   {
    "d": "2026-12-13",
    "t": "15:00",
