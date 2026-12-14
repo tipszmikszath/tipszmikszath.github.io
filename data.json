@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-14 14:15",
+ "frissitve": "2026-12-14 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 166,
-  "N": 73,
+  "tipp": 167,
+  "N": 74,
   "V": 81,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 7.67,
-  "tet_ft": 830000,
-  "profit_ft": 38350,
-  "vissza_ft": 868350
+  "egyseg": 8.65,
+  "tet_ft": 835000,
+  "profit_ft": 43250,
+  "vissza_ft": 878250
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 69,
-   "N": 28,
+   "tipp": 70,
+   "N": 29,
    "V": 34,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": -1.505,
-   "tet_ft": 345000,
-   "profit_ft": -7525,
-   "vissza_ft": 337475
+   "egyseg": -0.525,
+   "tet_ft": 350000,
+   "profit_ft": -2625,
+   "vissza_ft": 347375
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-14",
+   "t": "12:35",
+   "m": "Guangzhou - Beijing Royal Fighters",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Guangzhou +5,5",
+   "o": 1.98,
+   "r": "N"
+  },
   {
    "d": "2026-12-13",
    "t": "16:30",
