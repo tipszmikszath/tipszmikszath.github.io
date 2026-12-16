@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-16 14:15",
+ "frissitve": "2026-12-16 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 168,
-  "N": 75,
+  "tipp": 169,
+  "N": 76,
   "V": 81,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 9.6,
-  "tet_ft": 840000,
-  "profit_ft": 48000,
-  "vissza_ft": 888000
+  "egyseg": 10.5,
+  "tet_ft": 845000,
+  "profit_ft": 52500,
+  "vissza_ft": 897500
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 71,
-   "N": 30,
+   "tipp": 72,
+   "N": 31,
    "V": 34,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 0.425,
-   "tet_ft": 355000,
-   "profit_ft": 2125,
-   "vissza_ft": 357125
+   "egyseg": 1.325,
+   "tet_ft": 360000,
+   "profit_ft": 6625,
+   "vissza_ft": 366625
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-16",
+   "t": "12:35",
+   "m": "Guangzhou - Sichuan",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Sichuan +20,5",
+   "o": 1.9,
+   "r": "N"
+  },
   {
    "d": "2026-12-15",
    "t": "12:35",
