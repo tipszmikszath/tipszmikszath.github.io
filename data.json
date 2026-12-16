@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-16 20:15",
+ "frissitve": "2026-12-16 21:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 169,
-  "N": 76,
+  "tipp": 171,
+  "N": 78,
   "V": 81,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 10.5,
-  "tet_ft": 845000,
-  "profit_ft": 52500,
-  "vissza_ft": 897500
+  "egyseg": 13.72,
+  "tet_ft": 855000,
+  "profit_ft": 68600,
+  "vissza_ft": 923600
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 72,
-   "N": 31,
+   "tipp": 74,
+   "N": 33,
    "V": 34,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 1.325,
-   "tet_ft": 360000,
-   "profit_ft": 6625,
-   "vissza_ft": 366625
+   "egyseg": 4.545,
+   "tet_ft": 370000,
+   "profit_ft": 22725,
+   "vissza_ft": 392725
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-16",
+   "t": "19:00",
+   "m": "Kapfenberg - Furnir Dubrava",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Furnir Dubrava",
+   "o": 3.35,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "18:30",
+   "m": "Skjern - Nordsjaelland",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 61,5",
+   "tip": "Több, mint 61,5",
+   "o": 1.87,
+   "r": "N"
+  },
   {
    "d": "2026-12-16",
    "t": "12:35",
