@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-17 04:15",
+ "frissitve": "2026-12-17 05:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 173,
-  "N": 79,
+  "tipp": 174,
+  "N": 80,
   "V": 82,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 14.04,
-  "tet_ft": 865000,
-  "profit_ft": 70200,
-  "vissza_ft": 935200
+  "egyseg": 15.27,
+  "tet_ft": 870000,
+  "profit_ft": 76350,
+  "vissza_ft": 946350
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 76,
-   "N": 34,
+   "tipp": 77,
+   "N": 35,
    "V": 35,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 4.865,
-   "tet_ft": 380000,
-   "profit_ft": 24325,
-   "vissza_ft": 404325
+   "egyseg": 6.095,
+   "tet_ft": 385000,
+   "profit_ft": 30475,
+   "vissza_ft": 415475
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-17",
+   "t": "01:30",
+   "m": "Toronto - San Antonio",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "San Antonio",
+   "o": 2.23,
+   "r": "N"
+  },
   {
    "d": "2026-12-16",
    "t": "22:00",
