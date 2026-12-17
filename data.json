@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-16 23:15",
+ "frissitve": "2026-12-17 01:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 171,
-  "N": 78,
-  "V": 81,
+  "tipp": 173,
+  "N": 79,
+  "V": 82,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 13.72,
-  "tet_ft": 855000,
-  "profit_ft": 68600,
-  "vissza_ft": 923600
+  "egyseg": 14.04,
+  "tet_ft": 865000,
+  "profit_ft": 70200,
+  "vissza_ft": 935200
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 74,
-   "N": 33,
-   "V": 34,
+   "tipp": 76,
+   "N": 34,
+   "V": 35,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 4.545,
-   "tet_ft": 370000,
-   "profit_ft": 22725,
-   "vissza_ft": 392725
+   "egyseg": 4.865,
+   "tet_ft": 380000,
+   "profit_ft": 24325,
+   "vissza_ft": 404325
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-16",
+   "t": "22:00",
+   "m": "Aguas Santas - Vitoria SC",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 52,5",
+   "tip": "Több, mint 52,5",
+   "o": 1.89,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "21:00",
+   "m": "PSV - Vitesse",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 4",
+   "tip": "Kevesebb, mint 4",
+   "o": 2.32,
+   "r": "N"
+  },
   {
    "d": "2026-12-16",
    "t": "19:00",
