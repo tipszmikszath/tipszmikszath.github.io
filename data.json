@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-17 22:15",
+ "frissitve": "2026-12-17 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 176,
-  "N": 81,
-  "V": 83,
+  "tipp": 179,
+  "N": 82,
+  "V": 85,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 15.34,
-  "tet_ft": 880000,
-  "profit_ft": 76700,
-  "vissza_ft": 956700
+  "egyseg": 13.85,
+  "tet_ft": 895000,
+  "profit_ft": 69250,
+  "vissza_ft": 964250
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 79,
-   "N": 36,
-   "V": 36,
+   "tipp": 82,
+   "N": 37,
+   "V": 38,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 6.165,
-   "tet_ft": 395000,
-   "profit_ft": 30825,
-   "vissza_ft": 425825
+   "egyseg": 4.675,
+   "tet_ft": 410000,
+   "profit_ft": 23375,
+   "vissza_ft": 433375
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-17",
+   "t": "20:15",
+   "m": "Stjarnan - KR Reykjavik",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Stjarnan",
+   "o": 2.08,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "20:15",
+   "m": "Njardvik - IR Reykjavik",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Njardvik",
+   "o": 1.51,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "20:15",
+   "m": "Armann - Höttur",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Armann",
+   "o": 3.2,
+   "r": "V"
+  },
   {
    "d": "2026-12-17",
    "t": "12:35",
