@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-18 21:15",
+ "frissitve": "2026-12-18 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 180,
-  "N": 83,
-  "V": 85,
+  "tipp": 182,
+  "N": 84,
+  "V": 86,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 15.53,
-  "tet_ft": 900000,
-  "profit_ft": 77650,
-  "vissza_ft": 977650
+  "egyseg": 16.49,
+  "tet_ft": 910000,
+  "profit_ft": 82450,
+  "vissza_ft": 992450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 83,
-   "N": 38,
-   "V": 38,
+   "tipp": 85,
+   "N": 39,
+   "V": 39,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 6.355,
-   "tet_ft": 415000,
-   "profit_ft": 31775,
-   "vissza_ft": 446775
+   "egyseg": 7.315,
+   "tet_ft": 425000,
+   "profit_ft": 36575,
+   "vissza_ft": 461575
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-18",
+   "t": "19:04",
+   "m": "Nässjö - Jamtland",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Nässjö",
+   "o": 2.96,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "19:04",
+   "m": "Hogsbo - Södertälje",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Södertälje -7,5",
+   "o": 1.87,
+   "r": "V"
+  },
   {
    "d": "2026-12-18",
    "t": "17:00",
