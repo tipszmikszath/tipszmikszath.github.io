@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-18 19:15",
+ "frissitve": "2026-12-18 20:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 179,
-  "N": 82,
+  "tipp": 180,
+  "N": 83,
   "V": 85,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 13.85,
-  "tet_ft": 895000,
-  "profit_ft": 69250,
-  "vissza_ft": 964250
+  "egyseg": 15.53,
+  "tet_ft": 900000,
+  "profit_ft": 77650,
+  "vissza_ft": 977650
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 82,
-   "N": 37,
+   "tipp": 83,
+   "N": 38,
    "V": 38,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 4.675,
-   "tet_ft": 410000,
-   "profit_ft": 23375,
-   "vissza_ft": 433375
+   "egyseg": 6.355,
+   "tet_ft": 415000,
+   "profit_ft": 31775,
+   "vissza_ft": 446775
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-18",
+   "t": "17:00",
+   "m": "Trabzonspor - Galatasaray",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Trabzonspor",
+   "o": 2.68,
+   "r": "N"
+  },
   {
    "d": "2026-12-17",
    "t": "20:15",
