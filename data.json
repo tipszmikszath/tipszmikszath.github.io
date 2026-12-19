@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-19 16:15",
+ "frissitve": "2026-12-19 17:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 184,
+  "tipp": 185,
   "N": 84,
-  "V": 88,
+  "V": 89,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 14.49,
-  "tet_ft": 920000,
-  "profit_ft": 72450,
+  "egyseg": 13.49,
+  "tet_ft": 925000,
+  "profit_ft": 67450,
   "vissza_ft": 992450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 87,
+   "tipp": 88,
    "N": 39,
-   "V": 41,
+   "V": 42,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 5.315,
-   "tet_ft": 435000,
-   "profit_ft": 26575,
+   "egyseg": 4.315,
+   "tet_ft": 440000,
+   "profit_ft": 21575,
    "vissza_ft": 461575
   },
   {
@@ -51,6 +51,16 @@
    "p": "Ázsiai gólszám 2,25",
    "tip": "Kevesebb, mint 2,25",
    "o": 2.44,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "14:00",
+   "m": "Al-Duhail - Al-Markhiya",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Al-Markhiya",
+   "o": 2.77,
    "r": "V"
   },
   {
