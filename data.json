@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-19 18:15",
+ "frissitve": "2026-12-19 19:15",
  "pelda_tet": 5000,
- "fuggo": 0,
+ "fuggo": 1,
  "osszes": {
-  "tipp": 185,
+  "tipp": 186,
   "N": 84,
-  "V": 89,
+  "V": 90,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 13.49,
-  "tet_ft": 925000,
-  "profit_ft": 67450,
+  "egyseg": 12.49,
+  "tet_ft": 930000,
+  "profit_ft": 62450,
   "vissza_ft": 992450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 88,
+   "tipp": 89,
    "N": 39,
-   "V": 42,
+   "V": 43,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 4.315,
-   "tet_ft": 440000,
-   "profit_ft": 21575,
+   "egyseg": 3.315,
+   "tet_ft": 445000,
+   "profit_ft": 16575,
    "vissza_ft": 461575
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-19",
+   "t": "16:30",
+   "m": "E. Alexandrova - Shuai Zhang",
+   "s": "🎾 Tenisz",
+   "p": "Mérkőzés győztese",
+   "tip": "Shuai Zhang",
+   "o": 2.55,
+   "r": "V"
+  },
   {
    "d": "2026-12-19",
    "t": "14:00",
