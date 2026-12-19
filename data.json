@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-19 21:15",
+ "frissitve": "2026-12-19 22:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 187,
-  "N": 84,
+  "tipp": 189,
+  "N": 86,
   "V": 90,
   "P": 7,
   "FN": 5,
   "FV": 1,
-  "egyseg": 12.49,
-  "tet_ft": 935000,
-  "profit_ft": 62450,
-  "vissza_ft": 997450
+  "egyseg": 14.81,
+  "tet_ft": 945000,
+  "profit_ft": 74050,
+  "vissza_ft": 1019050
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 90,
-   "N": 39,
+   "tipp": 92,
+   "N": 41,
    "V": 43,
    "P": 5,
    "FN": 3,
    "FV": 0,
-   "egyseg": 3.315,
-   "tet_ft": 450000,
-   "profit_ft": 16575,
-   "vissza_ft": 466575
+   "egyseg": 5.635,
+   "tet_ft": 460000,
+   "profit_ft": 28175,
+   "vissza_ft": 488175
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-19",
+   "t": "19:00",
+   "m": "CD Cisneros Alter - Melilla",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "CD Cisneros Alter",
+   "o": 2.64,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "18:30",
+   "m": "Conqueridor Valencia - Teruel",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Conqueridor Valencia",
+   "o": 1.68,
+   "r": "N"
+  },
   {
    "d": "2026-12-19",
    "t": "18:00",
