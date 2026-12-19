@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-19 15:15",
+ "frissitve": "2026-12-19 16:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 183,
+  "tipp": 184,
   "N": 84,
-  "V": 87,
+  "V": 88,
   "P": 6,
   "FN": 5,
   "FV": 1,
-  "egyseg": 15.49,
-  "tet_ft": 915000,
-  "profit_ft": 77450,
+  "egyseg": 14.49,
+  "tet_ft": 920000,
+  "profit_ft": 72450,
   "vissza_ft": 992450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 86,
+   "tipp": 87,
    "N": 39,
-   "V": 40,
+   "V": 41,
    "P": 4,
    "FN": 3,
    "FV": 0,
-   "egyseg": 6.315,
-   "tet_ft": 430000,
-   "profit_ft": 31575,
+   "egyseg": 5.315,
+   "tet_ft": 435000,
+   "profit_ft": 26575,
    "vissza_ft": 461575
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-19",
+   "t": "14:00",
+   "m": "Esenler Erokspor - Bandirmaspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.44,
+   "r": "V"
+  },
   {
    "d": "2026-12-19",
    "t": "06:05",
