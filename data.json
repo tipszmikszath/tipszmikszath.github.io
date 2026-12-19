@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-19 22:15",
+ "frissitve": "2026-12-19 23:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 189,
-  "N": 86,
+  "tipp": 190,
+  "N": 87,
   "V": 90,
   "P": 7,
   "FN": 5,
   "FV": 1,
-  "egyseg": 14.81,
-  "tet_ft": 945000,
-  "profit_ft": 74050,
-  "vissza_ft": 1019050
+  "egyseg": 16.39,
+  "tet_ft": 950000,
+  "profit_ft": 81950,
+  "vissza_ft": 1031950
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 92,
-   "N": 41,
+   "tipp": 93,
+   "N": 42,
    "V": 43,
    "P": 5,
    "FN": 3,
    "FV": 0,
-   "egyseg": 5.635,
-   "tet_ft": 460000,
-   "profit_ft": 28175,
-   "vissza_ft": 488175
+   "egyseg": 7.215,
+   "tet_ft": 465000,
+   "profit_ft": 36075,
+   "vissza_ft": 501075
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-19",
+   "t": "20:00",
+   "m": "RSB Berkane - Simba SC",
+   "s": "⚽ Foci",
+   "p": "Gólszám 1,5",
+   "tip": "Kevesebb, mint 1,5",
+   "o": 2.58,
+   "r": "N"
+  },
   {
    "d": "2026-12-19",
    "t": "19:00",
