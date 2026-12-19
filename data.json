@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-19 19:15",
+ "frissitve": "2026-12-19 21:15",
  "pelda_tet": 5000,
  "fuggo": 1,
  "osszes": {
-  "tipp": 186,
+  "tipp": 187,
   "N": 84,
   "V": 90,
-  "P": 6,
+  "P": 7,
   "FN": 5,
   "FV": 1,
   "egyseg": 12.49,
-  "tet_ft": 930000,
+  "tet_ft": 935000,
   "profit_ft": 62450,
-  "vissza_ft": 992450
+  "vissza_ft": 997450
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 89,
+   "tipp": 90,
    "N": 39,
    "V": 43,
-   "P": 4,
+   "P": 5,
    "FN": 3,
    "FV": 0,
    "egyseg": 3.315,
-   "tet_ft": 445000,
+   "tet_ft": 450000,
    "profit_ft": 16575,
-   "vissza_ft": 461575
+   "vissza_ft": 466575
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-19",
+   "t": "18:00",
+   "m": "Kriens - Xamax",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.78,
+   "r": "P"
+  },
   {
    "d": "2026-12-19",
    "t": "16:30",
