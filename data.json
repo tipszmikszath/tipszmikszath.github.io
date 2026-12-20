@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-20 09:15",
+ "frissitve": "2026-12-20 10:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 190,
+  "tipp": 191,
   "N": 87,
   "V": 90,
   "P": 7,
-  "FN": 5,
+  "FN": 6,
   "FV": 1,
-  "egyseg": 16.39,
-  "tet_ft": 950000,
-  "profit_ft": 81950,
-  "vissza_ft": 1031950
+  "egyseg": 17.085,
+  "tet_ft": 955000,
+  "profit_ft": 85425,
+  "vissza_ft": 1040425
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 93,
+   "tipp": 94,
    "N": 42,
    "V": 43,
    "P": 5,
-   "FN": 3,
+   "FN": 4,
    "FV": 0,
-   "egyseg": 7.215,
-   "tet_ft": 465000,
-   "profit_ft": 36075,
-   "vissza_ft": 501075
+   "egyseg": 7.91,
+   "tet_ft": 470000,
+   "profit_ft": 39550,
+   "vissza_ft": 509550
   },
   {
    "honap": "2026-11",
@@ -92,6 +92,16 @@
    "tip": "Shuai Zhang",
    "o": 2.55,
    "r": "V"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "15:30",
+   "m": "Limonest Dardilly St-Didi - Annecy",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.39,
+   "r": "FN"
   },
   {
    "d": "2026-12-19",
