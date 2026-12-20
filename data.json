@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-20 18:15",
+ "frissitve": "2026-12-20 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 191,
+  "tipp": 194,
   "N": 87,
-  "V": 90,
+  "V": 93,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 17.085,
-  "tet_ft": 955000,
-  "profit_ft": 85425,
+  "egyseg": 14.085,
+  "tet_ft": 970000,
+  "profit_ft": 70425,
   "vissza_ft": 1040425
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 94,
+   "tipp": 97,
    "N": 42,
-   "V": 43,
+   "V": 46,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 7.91,
-   "tet_ft": 470000,
-   "profit_ft": 39550,
+   "egyseg": 4.91,
+   "tet_ft": 485000,
+   "profit_ft": 24550,
    "vissza_ft": 509550
   },
   {
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-20",
+   "t": "16:15",
+   "m": "Malmö - Hallby",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 60,5",
+   "tip": "Több, mint 60,5",
+   "o": 1.85,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "16:00",
+   "m": "Olympiakosz - Panetolikosz",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 2.25,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "16:00",
+   "m": "Heart of Lions - Debibi United FC",
+   "s": "⚽ Foci",
+   "p": "Gólszám 2,5",
+   "tip": "Kevesebb, mint 2,5",
+   "o": 1.93,
+   "r": "V"
+  },
   {
    "d": "2026-12-19",
    "t": "20:00",
