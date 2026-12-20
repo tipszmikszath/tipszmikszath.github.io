@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-20 20:15",
+ "frissitve": "2026-12-20 21:15",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 194,
-  "N": 87,
+  "tipp": 195,
+  "N": 88,
   "V": 93,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 14.085,
-  "tet_ft": 970000,
-  "profit_ft": 70425,
-  "vissza_ft": 1040425
+  "egyseg": 16.135,
+  "tet_ft": 975000,
+  "profit_ft": 80675,
+  "vissza_ft": 1055675
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 97,
-   "N": 42,
+   "tipp": 98,
+   "N": 43,
    "V": 46,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 4.91,
-   "tet_ft": 485000,
-   "profit_ft": 24550,
-   "vissza_ft": 509550
+   "egyseg": 6.96,
+   "tet_ft": 490000,
+   "profit_ft": 34800,
+   "vissza_ft": 524800
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-20",
+   "t": "17:00",
+   "m": "Uppsala - Örkelljunga",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Uppsala",
+   "o": 3.05,
+   "r": "N"
+  },
   {
    "d": "2026-12-20",
    "t": "16:15",
