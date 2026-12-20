@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-20 22:15",
+ "frissitve": "2026-12-20 23:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 195,
-  "N": 88,
+  "tipp": 196,
+  "N": 89,
   "V": 93,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 16.135,
-  "tet_ft": 975000,
-  "profit_ft": 80675,
-  "vissza_ft": 1055675
+  "egyseg": 17.235,
+  "tet_ft": 980000,
+  "profit_ft": 86175,
+  "vissza_ft": 1066175
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 98,
-   "N": 43,
+   "tipp": 99,
+   "N": 44,
    "V": 46,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 6.96,
-   "tet_ft": 490000,
-   "profit_ft": 34800,
-   "vissza_ft": 524800
+   "egyseg": 8.06,
+   "tet_ft": 495000,
+   "profit_ft": 40300,
+   "vissza_ft": 535300
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-20",
+   "t": "20:00",
+   "m": "PSV - Zwolle",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 4",
+   "tip": "Kevesebb, mint 4",
+   "o": 2.1,
+   "r": "N"
+  },
   {
    "d": "2026-12-20",
    "t": "17:00",
