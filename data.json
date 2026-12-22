@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-22 14:15",
+ "frissitve": "2026-12-22 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 197,
+  "tipp": 198,
   "N": 89,
-  "V": 94,
+  "V": 95,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 16.235,
-  "tet_ft": 985000,
-  "profit_ft": 81175,
+  "egyseg": 15.235,
+  "tet_ft": 990000,
+  "profit_ft": 76175,
   "vissza_ft": 1066175
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 100,
+   "tipp": 101,
    "N": 44,
-   "V": 47,
+   "V": 48,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 7.06,
-   "tet_ft": 500000,
-   "profit_ft": 35300,
+   "egyseg": 6.06,
+   "tet_ft": 505000,
+   "profit_ft": 30300,
    "vissza_ft": 535300
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-22",
+   "t": "12:35",
+   "m": "Beijing Ducks - Jiangsu Dragons",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Beijing Ducks -20,5",
+   "o": 1.98,
+   "r": "V"
+  },
   {
    "d": "2026-12-21",
    "t": "23:30",
