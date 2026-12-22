@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-22 01:15",
+ "frissitve": "2026-12-22 02:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 196,
+  "tipp": 197,
   "N": 89,
-  "V": 93,
+  "V": 94,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 17.235,
-  "tet_ft": 980000,
-  "profit_ft": 86175,
+  "egyseg": 16.235,
+  "tet_ft": 985000,
+  "profit_ft": 81175,
   "vissza_ft": 1066175
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 99,
+   "tipp": 100,
    "N": 44,
-   "V": 46,
+   "V": 47,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 8.06,
-   "tet_ft": 495000,
-   "profit_ft": 40300,
+   "egyseg": 7.06,
+   "tet_ft": 500000,
+   "profit_ft": 35300,
    "vissza_ft": 535300
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-21",
+   "t": "23:30",
+   "m": "Paulistano - Minas",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Paulistano",
+   "o": 3.75,
+   "r": "V"
+  },
   {
    "d": "2026-12-20",
    "t": "20:00",
