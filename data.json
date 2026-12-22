@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-22 20:15",
+ "frissitve": "2026-12-22 21:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 199,
-  "N": 90,
-  "V": 95,
+  "tipp": 201,
+  "N": 91,
+  "V": 96,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 16.005,
-  "tet_ft": 995000,
-  "profit_ft": 80025,
-  "vissza_ft": 1075025
+  "egyseg": 16.185,
+  "tet_ft": 1005000,
+  "profit_ft": 80925,
+  "vissza_ft": 1085925
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 102,
-   "N": 45,
-   "V": 48,
+   "tipp": 104,
+   "N": 46,
+   "V": 49,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 6.83,
-   "tet_ft": 510000,
-   "profit_ft": 34150,
-   "vissza_ft": 544150
+   "egyseg": 7.01,
+   "tet_ft": 520000,
+   "profit_ft": 35050,
+   "vissza_ft": 555050
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-22",
+   "t": "19:00",
+   "m": "Ringsted - Holstebro",
+   "s": "🤾 Kézilabda",
+   "p": "Hendikep",
+   "tip": "Ringsted +0,5",
+   "o": 2.21,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "18:30",
+   "m": "Fenerbahce - 24 Erzincanspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 4",
+   "tip": "Több, mint 4",
+   "o": 2.18,
+   "r": "N"
+  },
   {
    "d": "2026-12-22",
    "t": "16:30",
