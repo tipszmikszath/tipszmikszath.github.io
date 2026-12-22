@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-22 17:15",
+ "frissitve": "2026-12-22 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 198,
-  "N": 89,
+  "tipp": 199,
+  "N": 90,
   "V": 95,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 15.235,
-  "tet_ft": 990000,
-  "profit_ft": 76175,
-  "vissza_ft": 1066175
+  "egyseg": 16.005,
+  "tet_ft": 995000,
+  "profit_ft": 80025,
+  "vissza_ft": 1075025
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 101,
-   "N": 44,
+   "tipp": 102,
+   "N": 45,
    "V": 48,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 6.06,
-   "tet_ft": 505000,
-   "profit_ft": 30300,
-   "vissza_ft": 535300
+   "egyseg": 6.83,
+   "tet_ft": 510000,
+   "profit_ft": 34150,
+   "vissza_ft": 544150
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-22",
+   "t": "16:30",
+   "m": "Istanbul Basaksehir - Bursaspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Istanbul Basaksehir -0,75",
+   "o": 1.77,
+   "r": "N"
+  },
   {
    "d": "2026-12-22",
    "t": "12:35",
