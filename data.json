@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-23 13:15",
+ "frissitve": "2026-12-23 14:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 202,
-  "N": 92,
-  "V": 96,
+  "tipp": 205,
+  "N": 94,
+  "V": 97,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 17.255,
-  "tet_ft": 1010000,
-  "profit_ft": 86275,
-  "vissza_ft": 1096275
+  "egyseg": 19.055,
+  "tet_ft": 1025000,
+  "profit_ft": 95275,
+  "vissza_ft": 1120275
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 105,
-   "N": 47,
-   "V": 49,
+   "tipp": 108,
+   "N": 49,
+   "V": 50,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 8.08,
-   "tet_ft": 525000,
-   "profit_ft": 40400,
-   "vissza_ft": 565400
+   "egyseg": 9.88,
+   "tet_ft": 540000,
+   "profit_ft": 49400,
+   "vissza_ft": 589400
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,36 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-23",
+   "t": "12:00",
+   "m": "Hanam City - Chungnam",
+   "s": "🤾 Kézilabda",
+   "p": "Gólszám 48,5",
+   "tip": "Kevesebb, mint 48,5",
+   "o": 1.9,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "11:00",
+   "m": "Bandirmaspor - Genclerbirligi",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.91,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "11:00",
+   "m": "Yokohama FC - Yokohama FM",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Yokohama FC",
+   "o": 2.89,
+   "r": "N"
+  },
   {
    "d": "2026-12-23",
    "t": "04:30",
