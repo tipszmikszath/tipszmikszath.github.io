@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-23 16:15",
+ "frissitve": "2026-12-23 17:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 205,
+  "tipp": 206,
   "N": 94,
-  "V": 97,
+  "V": 98,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 19.055,
-  "tet_ft": 1025000,
-  "profit_ft": 95275,
+  "egyseg": 18.055,
+  "tet_ft": 1030000,
+  "profit_ft": 90275,
   "vissza_ft": 1120275
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 108,
+   "tipp": 109,
    "N": 49,
-   "V": 50,
+   "V": 51,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 9.88,
-   "tet_ft": 540000,
-   "profit_ft": 49400,
+   "egyseg": 8.88,
+   "tet_ft": 545000,
+   "profit_ft": 44400,
    "vissza_ft": 589400
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-23",
+   "t": "14:00",
+   "m": "Erzurumspor - Antalyaspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3,25",
+   "tip": "Kevesebb, mint 3,25",
+   "o": 2.39,
+   "r": "V"
+  },
   {
    "d": "2026-12-23",
    "t": "12:00",
