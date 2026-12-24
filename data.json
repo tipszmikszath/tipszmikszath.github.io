@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-24 20:15",
+ "frissitve": "2026-12-24 20:59",
  "pelda_tet": 5000,
- "fuggo": 1,
+ "fuggo": 0,
  "osszes": {
-  "tipp": 209,
-  "N": 97,
+  "tipp": 211,
+  "N": 99,
   "V": 98,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 21.415,
-  "tet_ft": 1045000,
-  "profit_ft": 107075,
-  "vissza_ft": 1152075
+  "egyseg": 23.345,
+  "tet_ft": 1055000,
+  "profit_ft": 116725,
+  "vissza_ft": 1171725
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 112,
-   "N": 52,
+   "tipp": 114,
+   "N": 54,
    "V": 51,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 12.24,
-   "tet_ft": 560000,
-   "profit_ft": 61200,
-   "vissza_ft": 621200
+   "egyseg": 14.17,
+   "tet_ft": 570000,
+   "profit_ft": 70850,
+   "vissza_ft": 640850
   },
   {
    "honap": "2026-11",
@@ -45,12 +45,32 @@
  "tippek": [
   {
    "d": "2026-12-24",
+   "t": "18:30",
+   "m": "Besiktas - Eskisehirspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Besiktas -3,75",
+   "o": 1.98,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-24",
    "t": "16:30",
    "m": "Al-Talaba - Erbil",
    "s": "⚽ Foci",
    "p": "Mérkőzés győztese (1X2)",
    "tip": "Erbil",
    "o": 1.76,
+   "r": "N"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "15:00",
+   "m": "Göztepe Izmír - Corum",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3",
+   "tip": "Kevesebb, mint 3",
+   "o": 1.95,
    "r": "N"
   },
   {
