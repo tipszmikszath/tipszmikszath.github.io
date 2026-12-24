@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-24 13:15",
+ "frissitve": "2026-12-24 14:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 206,
-  "N": 94,
+  "tipp": 207,
+  "N": 95,
   "V": 98,
   "P": 7,
   "FN": 6,
   "FV": 1,
-  "egyseg": 18.055,
-  "tet_ft": 1030000,
-  "profit_ft": 90275,
-  "vissza_ft": 1120275
+  "egyseg": 19.375,
+  "tet_ft": 1035000,
+  "profit_ft": 96875,
+  "vissza_ft": 1131875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 109,
-   "N": 49,
+   "tipp": 110,
+   "N": 50,
    "V": 51,
    "P": 5,
    "FN": 4,
    "FV": 0,
-   "egyseg": 8.88,
-   "tet_ft": 545000,
-   "profit_ft": 44400,
-   "vissza_ft": 589400
+   "egyseg": 10.2,
+   "tet_ft": 550000,
+   "profit_ft": 51000,
+   "vissza_ft": 601000
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-24",
+   "t": "11:00",
+   "m": "Gaziantep FK - Balikesirspor",
+   "s": "⚽ Foci",
+   "p": "Ázsiai hendikep",
+   "tip": "Gaziantep FK -2,75",
+   "o": 2.32,
+   "r": "N"
+  },
   {
    "d": "2026-12-23",
    "t": "14:00",
