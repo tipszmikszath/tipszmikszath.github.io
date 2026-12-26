@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-26 10:15",
+ "frissitve": "2026-12-26 18:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 212,
+  "tipp": 213,
   "N": 100,
   "V": 98,
   "P": 7,
-  "FN": 6,
+  "FN": 7,
   "FV": 1,
-  "egyseg": 24.065,
-  "tet_ft": 1060000,
-  "profit_ft": 120325,
-  "vissza_ft": 1180325
+  "egyseg": 24.725,
+  "tet_ft": 1065000,
+  "profit_ft": 123625,
+  "vissza_ft": 1188625
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 115,
+   "tipp": 116,
    "N": 55,
    "V": 51,
    "P": 5,
-   "FN": 4,
+   "FN": 5,
    "FV": 0,
-   "egyseg": 14.89,
-   "tet_ft": 575000,
-   "profit_ft": 74450,
-   "vissza_ft": 649450
+   "egyseg": 15.55,
+   "tet_ft": 580000,
+   "profit_ft": 77750,
+   "vissza_ft": 657750
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-26",
+   "t": "15:30",
+   "m": "Llandudno - Colwyn Bay",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 2,25",
+   "tip": "Kevesebb, mint 2,25",
+   "o": 2.32,
+   "r": "FN"
+  },
   {
    "d": "2026-12-25",
    "t": "06:00",
