@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-26 18:15",
+ "frissitve": "2026-12-26 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 213,
+  "tipp": 215,
   "N": 100,
-  "V": 98,
+  "V": 100,
   "P": 7,
   "FN": 7,
   "FV": 1,
-  "egyseg": 24.725,
-  "tet_ft": 1065000,
-  "profit_ft": 123625,
+  "egyseg": 22.725,
+  "tet_ft": 1075000,
+  "profit_ft": 113625,
   "vissza_ft": 1188625
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 116,
+   "tipp": 118,
    "N": 55,
-   "V": 51,
+   "V": 53,
    "P": 5,
    "FN": 5,
    "FV": 0,
-   "egyseg": 15.55,
-   "tet_ft": 580000,
-   "profit_ft": 77750,
+   "egyseg": 13.55,
+   "tet_ft": 590000,
+   "profit_ft": 67750,
    "vissza_ft": 657750
   },
   {
@@ -43,6 +43,26 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-26",
+   "t": "16:30",
+   "m": "Maccabi Haifa - Hapoel Raanana",
+   "s": "⚽ Foci",
+   "p": "Ázsiai gólszám 3,75",
+   "tip": "Több, mint 3,75",
+   "o": 2.33,
+   "r": "V"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "16:00",
+   "m": "Vision FC - Asante Kotoko",
+   "s": "⚽ Foci",
+   "p": "Gólszám 1,5",
+   "tip": "Kevesebb, mint 1,5",
+   "o": 2.26,
+   "r": "V"
+  },
   {
    "d": "2026-12-26",
    "t": "15:30",
