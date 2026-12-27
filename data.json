@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-27 23:15",
+ "frissitve": "2026-12-28 00:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 219,
-  "N": 101,
+  "tipp": 220,
+  "N": 102,
   "V": 102,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 23.855,
-  "tet_ft": 1095000,
-  "profit_ft": 119275,
-  "vissza_ft": 1214275
+  "egyseg": 25.955,
+  "tet_ft": 1100000,
+  "profit_ft": 129775,
+  "vissza_ft": 1229775
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 122,
-   "N": 56,
+   "tipp": 123,
+   "N": 57,
    "V": 55,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 14.68,
-   "tet_ft": 610000,
-   "profit_ft": 73400,
-   "vissza_ft": 683400
+   "egyseg": 16.78,
+   "tet_ft": 615000,
+   "profit_ft": 83900,
+   "vissza_ft": 698900
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-27",
+   "t": "21:00",
+   "m": "Minas - Flamengo",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Flamengo",
+   "o": 3.1,
+   "r": "N"
+  },
   {
    "d": "2026-12-27",
    "t": "18:00",
