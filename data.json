@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-27 18:15",
+ "frissitve": "2026-12-27 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 216,
-  "N": 100,
+  "tipp": 217,
+  "N": 101,
   "V": 101,
   "P": 7,
   "FN": 7,
   "FV": 1,
-  "egyseg": 21.725,
-  "tet_ft": 1080000,
-  "profit_ft": 108625,
-  "vissza_ft": 1188625
+  "egyseg": 24.175,
+  "tet_ft": 1085000,
+  "profit_ft": 120875,
+  "vissza_ft": 1205875
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 119,
-   "N": 55,
+   "tipp": 120,
+   "N": 56,
    "V": 54,
    "P": 5,
    "FN": 5,
    "FV": 0,
-   "egyseg": 12.55,
-   "tet_ft": 595000,
-   "profit_ft": 62750,
-   "vissza_ft": 657750
+   "egyseg": 15.0,
+   "tet_ft": 600000,
+   "profit_ft": 75000,
+   "vissza_ft": 675000
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-27",
+   "t": "16:00",
+   "m": "Alkar Sinj - Samobor",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Samobor",
+   "o": 3.45,
+   "r": "N"
+  },
   {
    "d": "2026-12-27",
    "t": "06:05",
