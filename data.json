@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-27 08:15",
+ "frissitve": "2026-12-27 09:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 215,
+  "tipp": 216,
   "N": 100,
-  "V": 100,
+  "V": 101,
   "P": 7,
   "FN": 7,
   "FV": 1,
-  "egyseg": 22.725,
-  "tet_ft": 1075000,
-  "profit_ft": 113625,
+  "egyseg": 21.725,
+  "tet_ft": 1080000,
+  "profit_ft": 108625,
   "vissza_ft": 1188625
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 118,
+   "tipp": 119,
    "N": 55,
-   "V": 53,
+   "V": 54,
    "P": 5,
    "FN": 5,
    "FV": 0,
-   "egyseg": 13.55,
-   "tet_ft": 590000,
-   "profit_ft": 67750,
+   "egyseg": 12.55,
+   "tet_ft": 595000,
+   "profit_ft": 62750,
    "vissza_ft": 657750
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-27",
+   "t": "06:05",
+   "m": "Shiga - Hiroshima",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Hiroshima -7,5",
+   "o": 2.03,
+   "r": "V"
+  },
   {
    "d": "2026-12-26",
    "t": "16:30",
