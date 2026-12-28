@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-28 14:15",
+ "frissitve": "2026-12-28 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 220,
-  "N": 102,
+  "tipp": 221,
+  "N": 103,
   "V": 102,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 25.955,
-  "tet_ft": 1100000,
-  "profit_ft": 129775,
-  "vissza_ft": 1229775
+  "egyseg": 26.765,
+  "tet_ft": 1105000,
+  "profit_ft": 133825,
+  "vissza_ft": 1238825
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 123,
-   "N": 57,
+   "tipp": 124,
+   "N": 58,
    "V": 55,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 16.78,
-   "tet_ft": 615000,
-   "profit_ft": 83900,
-   "vissza_ft": 698900
+   "egyseg": 17.59,
+   "tet_ft": 620000,
+   "profit_ft": 87950,
+   "vissza_ft": 707950
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-28",
+   "t": "12:35",
+   "m": "Shandong - Liaoning",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Liaoning",
+   "o": 1.81,
+   "r": "N"
+  },
   {
    "d": "2026-12-27",
    "t": "21:00",
