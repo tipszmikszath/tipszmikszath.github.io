@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-28 18:15",
+ "frissitve": "2026-12-28 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 221,
+  "tipp": 222,
   "N": 103,
-  "V": 102,
+  "V": 103,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 26.765,
-  "tet_ft": 1105000,
-  "profit_ft": 133825,
+  "egyseg": 25.765,
+  "tet_ft": 1110000,
+  "profit_ft": 128825,
   "vissza_ft": 1238825
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 124,
+   "tipp": 125,
    "N": 58,
-   "V": 55,
+   "V": 56,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 17.59,
-   "tet_ft": 620000,
-   "profit_ft": 87950,
+   "egyseg": 16.59,
+   "tet_ft": 625000,
+   "profit_ft": 82950,
    "vissza_ft": 707950
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-28",
+   "t": "16:00",
+   "m": "Kun Khalifat - Ikorodu City",
+   "s": "⚽ Foci",
+   "p": "Gólszám 3,5",
+   "tip": "Több, mint 3,5",
+   "o": 2.38,
+   "r": "V"
+  },
   {
    "d": "2026-12-28",
    "t": "12:35",
