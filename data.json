@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-29 14:15",
+ "frissitve": "2026-12-29 15:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 222,
-  "N": 103,
+  "tipp": 223,
+  "N": 104,
   "V": 103,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 25.765,
-  "tet_ft": 1110000,
-  "profit_ft": 128825,
-  "vissza_ft": 1238825
+  "egyseg": 26.695,
+  "tet_ft": 1115000,
+  "profit_ft": 133475,
+  "vissza_ft": 1248475
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 125,
-   "N": 58,
+   "tipp": 126,
+   "N": 59,
    "V": 56,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 16.59,
-   "tet_ft": 625000,
-   "profit_ft": 82950,
-   "vissza_ft": 707950
+   "egyseg": 17.52,
+   "tet_ft": 630000,
+   "profit_ft": 87600,
+   "vissza_ft": 717600
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-29",
+   "t": "12:35",
+   "m": "Jiangsu Dragons - Xinjiang",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Jiangsu Dragons -3,5",
+   "o": 1.93,
+   "r": "N"
+  },
   {
    "d": "2026-12-28",
    "t": "16:00",
