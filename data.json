@@ -1,31 +1,31 @@
 {
- "frissitve": "2026-12-29 18:15",
+ "frissitve": "2026-12-29 19:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 223,
+  "tipp": 224,
   "N": 104,
-  "V": 103,
+  "V": 104,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 26.695,
-  "tet_ft": 1115000,
-  "profit_ft": 133475,
+  "egyseg": 25.695,
+  "tet_ft": 1120000,
+  "profit_ft": 128475,
   "vissza_ft": 1248475
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 126,
+   "tipp": 127,
    "N": 59,
-   "V": 56,
+   "V": 57,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 17.52,
-   "tet_ft": 630000,
-   "profit_ft": 87600,
+   "egyseg": 16.52,
+   "tet_ft": 635000,
+   "profit_ft": 82600,
    "vissza_ft": 717600
   },
   {
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-29",
+   "t": "16:00",
+   "m": "Al-Talaba - Al-Mosul",
+   "s": "⚽ Foci",
+   "p": "Mérkőzés győztese (1X2)",
+   "tip": "Al-Mosul",
+   "o": 2.29,
+   "r": "V"
+  },
   {
    "d": "2026-12-29",
    "t": "12:35",
