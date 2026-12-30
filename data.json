@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-30 19:15",
+ "frissitve": "2026-12-30 20:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 225,
-  "N": 104,
+  "tipp": 226,
+  "N": 105,
   "V": 105,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 24.695,
-  "tet_ft": 1125000,
-  "profit_ft": 123475,
-  "vissza_ft": 1248475
+  "egyseg": 25.435,
+  "tet_ft": 1130000,
+  "profit_ft": 127175,
+  "vissza_ft": 1257175
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 128,
-   "N": 59,
+   "tipp": 129,
+   "N": 60,
    "V": 58,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 15.52,
-   "tet_ft": 640000,
-   "profit_ft": 77600,
-   "vissza_ft": 717600
+   "egyseg": 16.26,
+   "tet_ft": 645000,
+   "profit_ft": 81300,
+   "vissza_ft": 726300
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-30",
+   "t": "18:00",
+   "m": "Ostrava - Zlín",
+   "s": "🏐 Röplabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Zlín",
+   "o": 1.74,
+   "r": "N"
+  },
   {
    "d": "2026-12-30",
    "t": "12:35",
