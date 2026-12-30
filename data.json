@@ -1,32 +1,32 @@
 {
- "frissitve": "2026-12-30 21:15",
+ "frissitve": "2026-12-30 22:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 226,
-  "N": 105,
+  "tipp": 227,
+  "N": 106,
   "V": 105,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 25.435,
-  "tet_ft": 1130000,
-  "profit_ft": 127175,
-  "vissza_ft": 1257175
+  "egyseg": 27.535,
+  "tet_ft": 1135000,
+  "profit_ft": 137675,
+  "vissza_ft": 1272675
  },
  "honapok": [
   {
    "honap": "2026-12",
-   "tipp": 129,
-   "N": 60,
+   "tipp": 130,
+   "N": 61,
    "V": 58,
    "P": 5,
    "FN": 6,
    "FV": 0,
-   "egyseg": 16.26,
-   "tet_ft": 645000,
-   "profit_ft": 81300,
-   "vissza_ft": 726300
+   "egyseg": 18.36,
+   "tet_ft": 650000,
+   "profit_ft": 91800,
+   "vissza_ft": 741800
   },
   {
    "honap": "2026-11",
@@ -43,6 +43,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2026-12-30",
+   "t": "19:04",
+   "m": "Köping - Sloga Uppsala",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Sloga Uppsala",
+   "o": 3.1,
+   "r": "N"
+  },
   {
    "d": "2026-12-30",
    "t": "18:00",
