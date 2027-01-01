@@ -355,6 +355,7 @@ function tabs(){
 function today(){
   const n=D.nap, el=$('today'), TG='https://t.me/+l9BNsQg8XktkYmE0';
   const ma=D.ma_meg||0;
+  recent();
   if(!n){el.innerHTML=`<div class="k">A nap tippje</div><div class="mm">Ma még nem ment ki tipp.</div><div class="sp">A csoportban elsőként látod, amint kimegy.</div><div class="btns"><a class="tg" data-goatcounter-click="belepes-naptipp" href="${TG}" target="_blank" rel="noopener">Belépek a klubba – ingyenes</a></div>`;return}
   const kezd=new Date(n.d+'T'+n.t), most=new Date();
   let badge;
@@ -370,6 +371,8 @@ function today(){
    <div class="btns">${(!n.r&&most<kezd&&n.link)?`<a class="tmx" href="${n.link}" target="_blank" rel="noopener">Tippmix</a>`:''}<a class="tg" data-goatcounter-click="belepes-naptipp" href="${TG}" target="_blank" rel="noopener">${ma>1?`Ma eddig ${ma} tipp ment ki a csoportba`:'A többi tipp a csoportban'}</a></div>
    <div class="w">18+ · Csak annyit tégy, amennyit nyugodt szívvel elveszíthetsz. Nyereség nem garantált.</div>`;
   el.querySelector('.mm').textContent=n.m; el.querySelector('.sp').textContent=`${n.s} · ${n.p}`; el.querySelector('.tp b').textContent=n.tip;
+}
+function recent(){
   $('recent').innerHTML=''; D.tippek.slice(0,15).forEach(t=>{const e=document.createElement('div');e.className='it';
     e.innerHTML=`<div class="r" style="background:${szin[t.r]}">${jel[t.r]}</div><div style="min-width:0"><div class="mm"></div><div class="dd"></div></div><div class="o">${t.o.toFixed(2)}</div>`;
     e.querySelector('.mm').textContent=t.m; e.querySelector('.dd').textContent=`${t.d.slice(5).replace('-','.')}. ${t.t} · ${t.tip}`; $('recent').appendChild(e)});
@@ -377,7 +380,7 @@ function today(){
 $('more').onclick=()=>{shown+=30;render()};
 window.addEventListener('resize',()=>D&&render());
 fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
-  D=d; if(D.honapok.length) sel=D.honapok[0].honap;
+  D=d; if(D.honapok.length) sel=D.honapok[0].tipp>=15?D.honapok[0].honap:'osszes';
   $('upd').textContent=D.frissitve;
   $('s-n').textContent=D.osszes.tipp; $('s-w').textContent=D.osszes.N+D.osszes.FN;
   $('dots').innerHTML=D.tippek.slice(0,10).map(t=>`<span class="dot ${t.r}" title="${t.m.replace(/"/g,'')}">${jel[t.r]}</span>`).join('');
