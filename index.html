@@ -8,8 +8,7 @@
 <meta property="og:title" content="TipszMikszáth – Az öreg úr Fogadóklubja">
 <meta property="og:description" content="Minden tipp a meccs ELŐTT. A vesztes is. Az összes eredmény, szépítés nélkül.">
 <meta property="og:image" content="https://tipszmikszath.github.io/oreg_ur.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--paper:#f1e6c9;--paper2:#e7d7af;--card:#fbf5e6;--ink:#2f2018;--soft:#6e5a47;--gold:#b8892f;--gold2:#e0b65a;--red:#a52828;--green:#1f7a45;
   --blue:#2a9dd8;--line:#d2bf93;--dark:#1d140f;--dark2:#2c1e16}
@@ -125,6 +124,34 @@ footer b{color:#e9dcc0}
   .sticky{display:block}
 }
 @media(max-width:440px){h2{font-size:1.8rem}.steps{grid-template-columns:1fr}.letter{padding:24px 20px}.bars .row{grid-template-columns:120px 1fr 52px;font-size:.86rem}}
+/* --- a nap tippje + oldalsáv --- */
+.side{max-width:1000px;margin:0 auto;padding:30px 22px 0}
+.today{background:radial-gradient(ellipse at 30% 0%,#4a3324 0%,var(--dark2) 60%,var(--dark) 100%);color:#f3e7cc;border:2px solid var(--gold);border-radius:14px;padding:18px 20px;box-shadow:0 10px 28px rgba(40,25,10,.3)}
+.today .k{color:var(--gold2);letter-spacing:3px;text-transform:uppercase;font-size:.75rem;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{font:800 .72rem system-ui,Segoe UI,Arial,sans-serif;letter-spacing:.5px;padding:4px 10px;border-radius:20px;color:#fff;white-space:nowrap}
+.badge.live{background:#2a9dd8}.badge.run{background:#7d6b58}.badge.N,.badge.FN{background:var(--green)}.badge.V,.badge.FV{background:var(--red)}.badge.P{background:#7d6b58}
+.today .mm{font:700 1.25rem/1.25 "Playfair Display",Georgia,serif;margin:10px 0 2px;color:#fff}
+.today .sp{font-size:.85rem;color:#cdbb98}
+.today .tp{margin:12px 0 4px;font-size:1.05rem}
+.today .tp b{color:#7fdc9f;font-size:1.25rem}
+.today .od{font-size:.9rem;color:#e9dcc0}
+.today .tm{font-size:.82rem;color:#cdbb98;margin-top:8px;border-top:1px solid rgba(224,182,90,.25);padding-top:8px}
+.today .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.today .btns a{flex:1;text-align:center;text-decoration:none;font:700 .9rem system-ui,Segoe UI,Arial,sans-serif;padding:10px 12px;border-radius:30px;white-space:nowrap}
+.today .tmx{background:#fff;color:#1d2b8f}.today .tg{background:var(--blue);color:#fff}
+.today .w{font-size:.72rem;color:#a8977c;margin-top:10px}
+.recent{display:none}
+.recent h4{font:700 1rem "Playfair Display",Georgia,serif;margin:20px 0 8px;color:var(--ink)}
+.recent .it{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:.8rem}
+.recent .it .r{width:22px;height:22px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font:700 .72rem system-ui,Arial,sans-serif}
+.recent .it .mm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.recent .it .dd{color:var(--soft);font-size:.74rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.recent .it .o{font:700 .8rem system-ui,Arial,sans-serif}
+.recent a.all{display:block;margin-top:10px;font-size:.85rem;color:var(--gold);font-weight:700}
+@media(min-width:1560px){
+  .side{position:fixed;top:72px;left:max(16px,calc((100vw - 1000px)/2 - 330px));width:300px;max-height:calc(100vh - 88px);overflow-y:auto;padding:0 4px 10px 0;z-index:10;scrollbar-width:thin}
+  .recent{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px 14px;margin-top:14px}
+}
 .faq-note{margin-top:18px;font-size:.9rem;opacity:.75}
 </style>
 <script data-goatcounter="https://tipszmikszath.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -160,6 +187,10 @@ footer b{color:#e9dcc0}
 <div class="ticker"><div class="in"><span>Az utolsó 10 lezárt tipp:</span><div class="dots" id="dots"></div></div></div>
 
 <main>
+<aside class="side" id="side">
+  <div class="today" id="today"><div class="k">A nap tippje</div><div class="sp">Betöltés…</div></div>
+  <div class="recent"><h4>Az eddigi tippek</h4><div id="recent"></div><a class="all" href="#eredmenyek">Az összes eredmény →</a></div>
+</aside>
 <section id="eredmenyek">
   <div class="sec-k">Szépítés nélkül</div>
   <h2>Az eredmények</h2>
@@ -196,7 +227,7 @@ footer b{color:#e9dcc0}
     <div class="step"><b>Jön a tipp</b>A Telegram-csoportban, a meccs előtt: meccs, kezdés, tipp, szorzó.</div>
     <div class="step"><b>Egy kattintás</b>A Tippmix-link egyből a meccshez visz, nem kell keresgélni.</div>
     <div class="step"><b>Nézd a szorzót</b>Ha legalább annyi, mint az „Amin még rakható”, megéri. Ha kevesebb, hagyd ki.</div>
-    <div class="step"><b>Reggel 9: mérleg</b>Mi jött be, mi nem. Ugyanez kerül ide is, óránként frissül.</div>
+    <div class="step"><b>Reggel 9: mérleg</b>Mi jött be, mi nem. Ugyanez kerül ide is, napközben folyamatosan frissül.</div>
   </div>
 </section>
 
@@ -215,17 +246,18 @@ footer b{color:#e9dcc0}
 <section id="gyik">
   <div class="sec-k">Gyakori kérdések</div>
   <h2>Kérdések</h2>
-  <details><summary>Mennyibe kerül?</summary><p>Semennyibe. A Telegram-csoport ingyenes.</p></details>
+  <details><summary>Mennyibe kerül?</summary><p>A Fogadóklub Telegram-csoport ingyenes. 2027 februárjától indul mellette egy fizetős VIP-csoport is, benne az összes tippel. Az ingyenes csoport ezután is megmarad, kevesebb tippel. Az eredmények továbbra is mind nyilvánosak maradnak ezen az oldalon.</p></details>
   <details><summary>Nincs Telegramom. Hogyan lépek be?</summary><p>A Telegram ingyenes üzenetküldő alkalmazás. 1) Töltsd le a Google Play-ből vagy az App Store-ból. 2) Regisztrálj a telefonszámoddal. 3) Gyere vissza ide, és nyomd meg a „Belépek a klubba” gombot. Ennyi, egy perc az egész.</p></details>
   <details><summary>Honnan tudom, hogy nem utólag írjátok be a tippeket?</summary><p>Minden tipp a meccs kezdése előtt kerül ki a Telegram-csoportba, és ott az üzenet időpontja mindenkinek látszik. Ide csak a már lezárt tippek kerülnek, ugyanazokkal az adatokkal.</p></details>
   <details><summary>Mit jelent az „Amin még rakható”?</summary><p>A tipp kiküldésekor az első szám az odds, ami akkor volt a Tippmixen. Az „amin még rakható” az a legkisebb odds, ahol még megéri megrakni. Ha a Tippmixen ennyi vagy több, nyugodtan rakd meg. Ha kevesebb, hagyd ki, mert a tipp értéke elfogyott.</p></details>
-  <details><summary>Honnan tudjuk, meddig van értéke egy tippnek?</summary><p>A program összeveti a Tippmix oddsát a nemzetközi piac legélesebb áraival. Ha a Tippmix többet fizet, mint amennyit az „igazi” esély indokol, a tipp értékes. Az „amin még rakható” az a pont, ahol ez az előny majdnem elfogy. Ez kiszámolt szám, nem tömegtipp és nem megérzés.</p></details>
+  <details><summary>Honnan tudjuk, meddig van értéke egy tippnek?</summary><p>Minden tippnél előre meghatározzuk, mi az a legkisebb szorzó, amin még megéri megrakni: ez az „amin még rakható”. Nem tömegtipp és nem megérzés, hanem minden tippnél gondos elemzés eredménye.</p></details>
   <details><summary>Mit jelent, hogy egy odds „beszakadt”?</summary><p>Azt, hogy az odds lement (például 2,68-ról 1,88-ra). Ez azt mutatja, hogy a piac is úgy gondolja, mint mi, vagyis jó árat fogtunk ki. Azt nem jelenti, hogy a tipp biztosan bejön, csak azt, hogy az ár, amin megraktad, jó volt.</p></details>
   <details><summary>Miért kell gyorsan rakni?</summary><p>Mert az odds hamar változhat: ha hír jön (sérülés, kieső játékos, összeállítás), a Tippmix is átáll. A tipp alatti Tippmix-linkre kattintva közvetlenül a meccshez jutsz.</p></details>
   <details><summary>Minden tippet meg kell rakni?</summary><p>Nem. Nem lehet mindet elérni, és ez rendben van. Csak azt rakd meg, amit el tudsz érni az „amin még rakható” áron vagy felül.</p></details>
   <details><summary>Mi az az „egység”?</summary><p>Egy tetszőleges, fix összeg, amit mindig ugyanannyit teszel fel egy tippre (pl. 1 000 Ft). Az eredményeket ezért egységben is mutatjuk: így bárki átszámolhatja a saját tétjére.</p></details>
   <details><summary>Mi az a ROI?</summary><p>Azt mutatja meg, hogy a feltett pénzed hány százalékát nyerted vissza haszonként. Például 10 tippre 1-1 egységet raksz (összesen 10 egység), és a végén 1 egység a nyereséged: ez +10% ROI. Ha mínuszban vagy, a ROI is mínusz.</p></details>
   <details><summary>Miért van vesztes tipp?</summary><p>Mert ez sport. Nincs olyan tippadó, akinek minden tippje bejön. Aki ilyet állít, az csak a nyerteseket mutatja. Itt minden tipp látszik.</p></details>
+  <details><summary>Miért nem tudok annyit feltenni, amennyit szeretnék?</summary><p>A fogadóiroda egyes meccseknél, főleg a kevésbé ismert bajnokságokban, alacsony tétkorlátot alkalmaz. Erre nincs ráhatásunk. Ilyenkor vagy kisebb téttel rakod meg, vagy kihagyod.</p></details>
   <details><summary>Mennyit tegyek egy tippre?</summary><p>Mindig ugyanannyit, és csak annyit, amennyit nyugodt szívvel elveszíthetsz. Ne emeld a tétet vesztes nap után, és ne próbáld „visszanyerni” a pénzt.</p></details>
   <p class="faq-note">Nem ígérünk biztos nyerést. Egy-egy tipp lehet vesztes, a hosszú táv és a fix tét számít. 18 év alatt tilos. Felelősen játssz!</p>
 </section>
@@ -240,6 +272,7 @@ footer b{color:#e9dcc0}
 <footer>
   <p><b>18+</b> · A fogadás szerencsejáték: nyereség nem garantálható. Csak annyit tegyél meg, amennyit nyugodt szívvel elveszíthetsz.</p>
   <p>Az oldal automatikusan frissül. Utolsó frissítés: <span id="upd">–</span> · A forintos összegek példák: mintha minden tippre ugyanannyit tettél volna.</p>
+  <p><a href="/adatkezeles/" style="color:#e0b65a">Adatkezelési tájékoztató</a></p>
 </footer>
 <a class="sticky" data-goatcounter-click="belepes-lebego" href="https://t.me/+l9BNsQg8XktkYmE0" target="_blank" rel="noopener">Belépek a klubba – ingyenes</a>
 
@@ -319,6 +352,28 @@ function tabs(){
     const b=document.createElement('button');b.textContent=l;if(k===sel)b.className='on';
     b.onclick=()=>{sel=k;sport='';shown=30;tabs();render()};T.appendChild(b)});
 }
+function today(){
+  const n=D.nap, el=$('today'), TG='https://t.me/+l9BNsQg8XktkYmE0';
+  const ma=D.ma_meg||0;
+  if(!n){el.innerHTML=`<div class="k">A nap tippje</div><div class="mm">Ma még nem ment ki tipp.</div><div class="sp">A csoportban elsőként látod, amint kimegy.</div><div class="btns"><a class="tg" data-goatcounter-click="belepes-naptipp" href="${TG}" target="_blank" rel="noopener">Belépek a klubba – ingyenes</a></div>`;return}
+  const kezd=new Date(n.d+'T'+n.t), most=new Date();
+  let badge;
+  if(n.r) badge=`<span class="badge ${n.r}">${{N:'NYERT',V:'VESZTETT',P:'VISSZAJÁRT',FN:'FÉLIG NYERT',FV:'FÉLIG VESZTETT'}[n.r]}</span>`;
+  else if(most<kezd) badge='<span class="badge live">MÉG RAKHATÓ</span>';
+  else badge='<span class="badge run">FOLYAMATBAN</span>';
+  const ki=n.ki.slice(11,16), kinap=n.ki.slice(5,10).replace('-','.')+'.', knap=n.d.slice(5).replace('-','.')+'.';
+  el.innerHTML=`<div class="k"><span>${n.tegnapi?'A tegnapi nap tippje':'A nap tippje'}</span>${badge}</div>
+   <div class="mm"></div><div class="sp"></div>
+   <div class="tp">Tipp: <b></b></div>
+   <div class="od">Szorzó: <b>${n.o.toFixed(2)}</b>${n.min?` · Amin még rakható: ${n.min.toFixed(2)}`:''}</div>
+   <div class="tm">Kiküldve a csoportba: <b>${kinap} ${ki}</b> · Kezdés: <b>${knap} ${n.t}</b></div>
+   <div class="btns">${(!n.r&&most<kezd&&n.link)?`<a class="tmx" href="${n.link}" target="_blank" rel="noopener">Tippmix</a>`:''}<a class="tg" data-goatcounter-click="belepes-naptipp" href="${TG}" target="_blank" rel="noopener">${ma>1?`Ma eddig ${ma} tipp ment ki a csoportba`:'A többi tipp a csoportban'}</a></div>
+   <div class="w">18+ · Csak annyit tégy, amennyit nyugodt szívvel elveszíthetsz. Nyereség nem garantált.</div>`;
+  el.querySelector('.mm').textContent=n.m; el.querySelector('.sp').textContent=`${n.s} · ${n.p}`; el.querySelector('.tp b').textContent=n.tip;
+  $('recent').innerHTML=''; D.tippek.slice(0,15).forEach(t=>{const e=document.createElement('div');e.className='it';
+    e.innerHTML=`<div class="r" style="background:${szin[t.r]}">${jel[t.r]}</div><div style="min-width:0"><div class="mm"></div><div class="dd"></div></div><div class="o">${t.o.toFixed(2)}</div>`;
+    e.querySelector('.mm').textContent=t.m; e.querySelector('.dd').textContent=`${t.d.slice(5).replace('-','.')}. ${t.t} · ${t.tip}`; $('recent').appendChild(e)});
+}
 $('more').onclick=()=>{shown+=30;render()};
 window.addEventListener('resize',()=>D&&render());
 fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
@@ -326,7 +381,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
   $('upd').textContent=D.frissitve;
   $('s-n').textContent=D.osszes.tipp; $('s-w').textContent=D.osszes.N+D.osszes.FN;
   $('dots').innerHTML=D.tippek.slice(0,10).map(t=>`<span class="dot ${t.r}" title="${t.m.replace(/"/g,'')}">${jel[t.r]}</span>`).join('');
-  tabs(); render();
+  tabs(); render(); today();
 }).catch(()=>{$('list').textContent='Az eredmények betöltése nem sikerült, próbáld újra később.'});
 </script>
 </body>
