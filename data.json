@@ -1,5 +1,5 @@
 {
- "frissitve": "2027-01-01 23:15",
+ "frissitve": "2027-01-02 00:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
@@ -2359,7 +2359,7 @@
   "min": 1.76,
   "r": "V",
   "link": "https://www.tippmix.hu/esemeny?id=5682489",
-  "tegnapi": false
+  "tegnapi": true
  },
- "ma_meg": 2
+ "ma_meg": 0
 }
