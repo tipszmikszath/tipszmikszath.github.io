@@ -1,20 +1,33 @@
 {
- "frissitve": "2027-01-01 09:15",
+ "frissitve": "2027-01-01 10:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 227,
+  "tipp": 228,
   "N": 106,
-  "V": 105,
+  "V": 106,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 27.535,
-  "tet_ft": 1135000,
-  "profit_ft": 137675,
+  "egyseg": 26.535,
+  "tet_ft": 1140000,
+  "profit_ft": 132675,
   "vissza_ft": 1272675
  },
  "honapok": [
+  {
+   "honap": "2027-01",
+   "tipp": 1,
+   "N": 0,
+   "V": 1,
+   "P": 0,
+   "FN": 0,
+   "FV": 0,
+   "egyseg": -1.0,
+   "tet_ft": 5000,
+   "profit_ft": -5000,
+   "vissza_ft": 0
+  },
   {
    "honap": "2026-12",
    "tipp": 130,
@@ -43,6 +56,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2027-01-01",
+   "t": "07:05",
+   "m": "Kawasaki Brave Thunders - Akita",
+   "s": "🏀 Kosárlabda",
+   "p": "Hendikep",
+   "tip": "Kawasaki Brave Thunders -5,5",
+   "o": 1.89,
+   "r": "V"
+  },
   {
    "d": "2026-12-30",
    "t": "19:04",
