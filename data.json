@@ -1,32 +1,32 @@
 {
- "frissitve": "2027-01-01 15:15",
+ "frissitve": "2027-01-01 16:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
-  "tipp": 228,
-  "N": 106,
+  "tipp": 229,
+  "N": 107,
   "V": 106,
   "P": 7,
   "FN": 8,
   "FV": 1,
-  "egyseg": 26.535,
-  "tet_ft": 1140000,
-  "profit_ft": 132675,
-  "vissza_ft": 1272675
+  "egyseg": 27.295,
+  "tet_ft": 1145000,
+  "profit_ft": 136475,
+  "vissza_ft": 1281475
  },
  "honapok": [
   {
    "honap": "2027-01",
-   "tipp": 1,
-   "N": 0,
+   "tipp": 2,
+   "N": 1,
    "V": 1,
    "P": 0,
    "FN": 0,
    "FV": 0,
-   "egyseg": -1.0,
-   "tet_ft": 5000,
-   "profit_ft": -5000,
-   "vissza_ft": 0
+   "egyseg": -0.24,
+   "tet_ft": 10000,
+   "profit_ft": -1200,
+   "vissza_ft": 8800
   },
   {
    "honap": "2026-12",
@@ -56,6 +56,16 @@
   }
  ],
  "tippek": [
+  {
+   "d": "2027-01-01",
+   "t": "12:35",
+   "m": "Qingdao - Shanxi",
+   "s": "🏀 Kosárlabda",
+   "p": "Mérkőzés győztese",
+   "tip": "Qingdao",
+   "o": 1.76,
+   "r": "N"
+  },
   {
    "d": "2027-01-01",
    "t": "07:05",
