@@ -1,5 +1,5 @@
 {
- "frissitve": "2027-01-01 18:44",
+ "frissitve": "2027-01-01 18:50",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
@@ -2347,6 +2347,19 @@
    "r": "N"
   }
  ],
- "nap": null,
+ "nap": {
+  "d": "2027-01-01",
+  "t": "07:05",
+  "ki": "2027-01-01 06:05",
+  "m": "Kawasaki Brave Thunders - Akita",
+  "s": "🏀 Kosárlabda",
+  "p": "Hendikep",
+  "tip": "Kawasaki Brave Thunders -5,5",
+  "o": 1.89,
+  "min": 1.76,
+  "r": "V",
+  "link": "https://www.tippmix.hu/esemeny?id=5682489",
+  "tegnapi": false
+ },
  "ma_meg": 2
 }
