@@ -1,5 +1,5 @@
 {
- "frissitve": "2027-01-02 08:15",
+ "frissitve": "2027-01-02 09:15",
  "pelda_tet": 5000,
  "fuggo": 0,
  "osszes": {
@@ -2348,18 +2348,18 @@
   }
  ],
  "nap": {
-  "d": "2027-01-01",
-  "t": "07:05",
-  "ki": "2027-01-01 06:05",
-  "m": "Kawasaki Brave Thunders - Akita",
-  "s": "🏀 Kosárlabda",
-  "p": "Hendikep",
-  "tip": "Kawasaki Brave Thunders -5,5",
-  "o": 1.89,
-  "min": 1.76,
-  "r": "V",
-  "link": "https://www.tippmix.hu/esemeny?id=5682489",
-  "tegnapi": true
+  "d": "2027-01-02",
+  "t": "16:00",
+  "ki": "2027-01-02 08:34",
+  "m": "Montrose - Cove Rangers",
+  "s": "⚽ Foci",
+  "p": "Gólszám 2,5",
+  "tip": "Kevesebb, mint 2,5",
+  "o": 2.26,
+  "min": 2.08,
+  "r": "",
+  "link": "https://www.tippmix.hu/esemeny?id=5682799",
+  "tegnapi": false
  },
- "ma_meg": 0
+ "ma_meg": 1
 }
